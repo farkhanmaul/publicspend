@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://publicspend.farkhanmaul.id/sitemap-index.xml
+Sitemap: https://pantauuang.farkhanmaul.id/sitemap-index.xml
