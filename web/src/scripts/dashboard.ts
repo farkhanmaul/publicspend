@@ -46,6 +46,20 @@ function initChart(id: string): echarts.ECharts | null {
   return c;
 }
 
+const RULE_LABELS: Record<string, string> = {
+  Duplicate: 'Transaksi Ganda',
+  Outlier: 'Outlier Nilai',
+  'Split-Purchase': 'Indikasi Pecah Paket',
+  'Budget Overrun': 'Melebihi Pagu',
+  'Data Quality': 'Data Tidak Lengkap',
+};
+
+const CONC_LABELS: Record<string, string> = {
+  High: 'Tinggi',
+  Moderate: 'Sedang',
+  Low: 'Rendah',
+};
+
 function renderAll(report: AuditReport, sourceLabel: string) {
   currentReport = report;
   const k = report.kpis;
@@ -59,11 +73,11 @@ function renderAll(report: AuditReport, sourceLabel: string) {
   setText('source-pill', sourceLabel);
   setText('kpi-budget', formatIdr(k.total_budget_idr));
   setText('kpi-realization', formatIdr(k.total_realization_idr));
-  setText('kpi-absorption', `${k.absorption_pct}% absorption · Q4 ${k.q4_spending_share_pct}%`);
-  setText('kpi-packages', `${k.package_count.toLocaleString()} pkgs`);
-  setText('kpi-vendors', `${k.agency_count} agencies · ${k.vendor_count} vendors`);
-  setText('kpi-flagged', `${k.flagged_package_count} flagged`);
-  setText('kpi-completeness', `${k.data_completeness_pct}% complete`);
+  setText('kpi-absorption', `Serapan ${k.absorption_pct}% · Porsi Q4 ${k.q4_spending_share_pct}%`);
+  setText('kpi-packages', `${k.package_count.toLocaleString('id-ID')} paket`);
+  setText('kpi-vendors', `${k.agency_count} OPD/Instansi · ${k.vendor_count} penyedia`);
+  setText('kpi-flagged', `${k.flagged_package_count} paket`);
+  setText('kpi-completeness', `Kelengkapan data ${k.data_completeness_pct}%`);
 
   setText('rs-dup', String(rs.duplicate_pairs));
   setText('rs-out', String(rs.statistical_outliers));
@@ -88,7 +102,7 @@ function renderCharts(report: AuditReport) {
     const shortName = (n: string) => (n.length > 26 ? `${n.slice(0, 24)}…` : n);
     c1.setOption({
       tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' } },
-      legend: { data: ['Budget (Rp M)', 'Realization (Rp M)'], textStyle: { color: c.text }, top: 0 },
+      legend: { data: ['Pagu (Rp M)', 'Realisasi (Rp M)'], textStyle: { color: c.text }, top: 0 },
       grid: { left: 10, right: 16, top: 34, bottom: 10, containLabel: true },
       xAxis: { type: 'value', axisLabel: { color: c.muted }, splitLine: { lineStyle: { color: c.grid } } },
       yAxis: {
@@ -98,13 +112,13 @@ function renderCharts(report: AuditReport) {
       },
       series: [
         {
-          name: 'Budget (Rp M)',
+          name: 'Pagu (Rp M)',
           type: 'bar',
           data: top.map((a) => Number((a.budget_idr / 1e9).toFixed(2))).reverse(),
           itemStyle: { color: c.grid, borderRadius: [0, 4, 4, 0] },
         },
         {
-          name: 'Realization (Rp M)',
+          name: 'Realisasi (Rp M)',
           type: 'bar',
           data: top.map((a) => Number((a.realization_idr / 1e9).toFixed(2))).reverse(),
           itemStyle: { color: c.blue, borderRadius: [0, 4, 4, 0] },
@@ -118,16 +132,16 @@ function renderCharts(report: AuditReport) {
   if (c2) {
     c2.setOption({
       tooltip: { trigger: 'axis' },
-      legend: { data: ['Realization (Rp M)', 'Packages'], textStyle: { color: c.text }, top: 0 },
+      legend: { data: ['Realisasi (Rp M)', 'Jumlah Paket'], textStyle: { color: c.text }, top: 0 },
       grid: { left: 12, right: 16, top: 38, bottom: 12, containLabel: true },
       xAxis: { type: 'category', data: report.quarterly.map((q) => q.quarter), axisLabel: { color: c.text } },
       yAxis: [
         { type: 'value', name: 'Rp M', nameTextStyle: { color: c.muted }, axisLabel: { color: c.muted }, splitLine: { lineStyle: { color: c.grid } } },
-        { type: 'value', name: 'Pkgs', nameTextStyle: { color: c.muted }, axisLabel: { color: c.muted }, splitLine: { show: false } },
+        { type: 'value', name: 'Paket', nameTextStyle: { color: c.muted }, axisLabel: { color: c.muted }, splitLine: { show: false } },
       ],
       series: [
         {
-          name: 'Realization (Rp M)',
+          name: 'Realisasi (Rp M)',
           type: 'bar',
           barMaxWidth: 42,
           data: report.quarterly.map((q) => ({
@@ -136,7 +150,7 @@ function renderCharts(report: AuditReport) {
           })),
         },
         {
-          name: 'Packages',
+          name: 'Jumlah Paket',
           type: 'line',
           yAxisIndex: 1,
           smooth: true,
@@ -186,23 +200,23 @@ function renderCharts(report: AuditReport) {
         trigger: 'item',
         formatter: (params: { value: [number, number, string, string] }) => {
           const [b, r, id, rule] = params.value;
-          return `<strong>${esc(id)}</strong> (${esc(rule)})<br/>Budget: Rp ${b} Jt<br/>Realization: Rp ${r} Jt`;
+          return `<strong>${esc(id)}</strong> (${esc(RULE_LABELS[rule] || rule)})<br/>Pagu: Rp ${b} Jt<br/>Realisasi: Rp ${r} Jt`;
         },
       },
-      legend: { data: ['Normal Sample', 'Flagged Risk'], textStyle: { color: c.text }, top: 0 },
+      legend: { data: ['Sampel Normal', 'Terindikasi Risiko'], textStyle: { color: c.text }, top: 0 },
       grid: { left: 12, right: 18, top: 34, bottom: 26, containLabel: true },
-      xAxis: { type: 'value', name: 'Budget (Rp Jt)', nameLocation: 'middle', nameGap: 20, axisLabel: { color: c.muted }, splitLine: { lineStyle: { color: c.grid } } },
-      yAxis: { type: 'value', name: 'Realization (Rp Jt)', axisLabel: { color: c.muted }, splitLine: { lineStyle: { color: c.grid } } },
+      xAxis: { type: 'value', name: 'Pagu (Rp Jt)', nameLocation: 'middle', nameGap: 20, axisLabel: { color: c.muted }, splitLine: { lineStyle: { color: c.grid } } },
+      yAxis: { type: 'value', name: 'Realisasi (Rp Jt)', axisLabel: { color: c.muted }, splitLine: { lineStyle: { color: c.grid } } },
       series: [
         {
-          name: 'Normal Sample',
+          name: 'Sampel Normal',
           type: 'scatter',
           symbolSize: 7,
           data: normal,
           itemStyle: { color: c.blue, opacity: 0.45 },
         },
         {
-          name: 'Flagged Risk',
+          name: 'Terindikasi Risiko',
           type: 'scatter',
           symbolSize: 10,
           data: flagged,
@@ -211,7 +225,7 @@ function renderCharts(report: AuditReport) {
             silent: true,
             symbol: 'none',
             lineStyle: { color: c.amber, type: 'dashed' },
-            label: { formatter: 'Rp 200 Jt Direct Limit', color: c.amber, position: 'insideEndTop' },
+            label: { formatter: 'Batas Pengadaan Langsung Rp 200 Jt', color: c.amber, position: 'insideEndTop' },
             data: [{ yAxis: 200 }],
           },
         },
@@ -233,7 +247,7 @@ function renderAgenciesTable(report: AuditReport) {
           <td class="mono">${esc(formatIdr(a.realization_idr))} (${a.absorption_pct}%)</td>
           <td class="mono">${a.package_count} / ${a.vendor_count}</td>
           <td class="mono">${a.hhi}</td>
-          <td><span class="badge ${cls}">${esc(a.concentration_level)}</span> ${esc(a.top_vendor)} (${a.top_vendor_share_pct}%)</td>
+          <td><span class="badge ${cls}">${esc(CONC_LABELS[a.concentration_level] || a.concentration_level)}</span> ${esc(a.top_vendor)} (${a.top_vendor_share_pct}%)</td>
         </tr>`;
     })
     .join('');
@@ -255,10 +269,10 @@ function renderFlaggedTable(report: AuditReport) {
       .includes(q);
   });
 
-  if (countEl) countEl.textContent = `Showing ${filtered.length} of ${report.flagged_packages.length} flagged packages`;
+  if (countEl) countEl.textContent = `Menampilkan ${filtered.length} dari ${report.flagged_packages.length} paket terindikasi`;
 
   if (!filtered.length) {
-    tbody.innerHTML = '<tr><td colspan="5" style="text-align:center;color:var(--muted);padding:24px">No flagged packages match your filter.</td></tr>';
+    tbody.innerHTML = '<tr><td colspan="5" style="text-align:center;color:var(--muted);padding:24px">Tidak ada paket yang cocok dengan filter pencarian.</td></tr>';
     return;
   }
 
@@ -272,13 +286,13 @@ function renderFlaggedTable(report: AuditReport) {
             <div class="mono" style="color:var(--muted)">${esc(p.quarter)} · ${esc(p.contract_date)}</div>
           </td>
           <td>
-            <strong>${esc(p.package_name || 'Untitled')}</strong>
+            <strong>${esc(p.package_name || 'Tanpa Judul')}</strong>
             <div style="color:var(--muted);font-size:0.78rem">${esc(p.agency)} · ${esc(p.vendor_name)}</div>
           </td>
           <td class="mono">${esc(formatIdr(p.realization_idr))}<div style="color:var(--muted)">${esc(p.procurement_method)}</div></td>
-          <td><span class="badge ${scoreCls}">Score ${p.risk_score}</span></td>
+          <td><span class="badge ${scoreCls}">Skor ${p.risk_score}</span></td>
           <td>
-            <div>${p.rules.map((r) => `<span class="badge badge-high">${esc(r)}</span>`).join('')}</div>
+            <div>${p.rules.map((r) => `<span class="badge badge-high">${esc(RULE_LABELS[r] || r)}</span>`).join('')}</div>
             <ul class="reason-list">${p.reasons.map((rsn) => `<li>${esc(rsn)}</li>`).join('')}</ul>
           </td>
         </tr>`;
@@ -291,7 +305,7 @@ const initialEl = document.getElementById('initial-report');
 if (initialEl?.textContent) {
   try {
     const initReport = JSON.parse(initialEl.textContent) as AuditReport;
-    renderAll(initReport, 'Default Synthetic Dataset (FY2026 · 590 pkgs)');
+    renderAll(initReport, `Dataset Sintetis TA 2026 · ${initReport.kpis.package_count} paket`);
   } catch {
     // ignore parse failure
   }
@@ -312,11 +326,11 @@ csvInput?.addEventListener('change', async () => {
   const text = await file.text();
   const rows = parseProcurementCsv(text);
   if (!rows.length) {
-    alert('No valid rows detected. Please ensure the CSV follows the PublicSpend schema (package_id, agency, vendor_name, budget_idr, realization_idr, etc.).');
+    alert('Tidak ada baris data valid. Pastikan kolom CSV mengikuti skema PantauUang (package_id, agency, vendor_name, budget_idr, realization_idr, dll.).');
     return;
   }
   const report = analyzeClientCsv(rows, file.name);
-  renderAll(report, `Local CSV: ${file.name} (${rows.length} rows · private in browser)`);
+  renderAll(report, `CSV Lokal: ${file.name} (${rows.length} baris · privat di browser)`);
 });
 
 // Export Preliminary Audit Memo (.md)
@@ -327,7 +341,7 @@ document.getElementById('export-memo-btn')?.addEventListener('click', () => {
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
   a.href = url;
-  a.download = 'publicspend-preliminary-audit-memo.md';
+  a.download = 'pantauuang-kertas-kerja-pap.md';
   a.click();
   URL.revokeObjectURL(url);
 });
@@ -348,7 +362,7 @@ if (savedTheme === 'dark' || savedTheme === 'light') {
   document.documentElement.dataset.theme = savedTheme;
 }
 const syncThemeBtn = () => {
-  if (themeBtn) themeBtn.textContent = document.documentElement.dataset.theme === 'dark' ? '☀️ Light' : '🌙 Dark';
+  if (themeBtn) themeBtn.textContent = document.documentElement.dataset.theme === 'dark' ? '☀️ Terang' : '🌙 Gelap';
 };
 syncThemeBtn();
 themeBtn?.addEventListener('click', () => {

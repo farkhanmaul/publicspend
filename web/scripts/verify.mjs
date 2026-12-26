@@ -22,7 +22,7 @@ for (const rel of required) {
 }
 
 const html = fs.readFileSync(path.join(distDir, 'index.html'), 'utf8');
-if (!html.includes('PublicSpend') || !html.includes('application/ld+json')) {
+if (!html.includes('PantauUang') || !html.includes('application/ld+json')) {
   console.error('index.html missing core content or JSON-LD');
   errors++;
 }

@@ -12,10 +12,12 @@ const rs = report.rule_summary;
 const schema = {
   '@context': 'https://schema.org',
   '@type': 'SoftwareApplication',
-  name: 'PublicSpend — Public Budget & Procurement Audit Intelligence',
+  name: 'PantauUang — Intelijen Audit Anggaran & Pengadaan Publik',
+  alternateName: 'PublicSpend',
   applicationCategory: 'FinanceApplication',
   operatingSystem: 'Web, Python CLI',
-  url: 'https://publicspend.farkhanmaul.id/',
+  inLanguage: 'id',
+  url: 'https://pantauuang.farkhanmaul.id/',
   author: {
     '@type': 'Person',
     name: 'M. Farkhan Maulana',
@@ -26,32 +28,33 @@ const schema = {
 };
 
 const docs = [
-  { name: 'PRD.md', desc: 'Problem statement, personas & requirements', href: 'https://github.com/farkhanmaul/publicspend/blob/main/docs/PRD.md' },
-  { name: 'ARCHITECTURE.md', desc: 'Python engine + Edge dashboard topology', href: 'https://github.com/farkhanmaul/publicspend/blob/main/docs/ARCHITECTURE.md' },
-  { name: 'DATA_DICTIONARY.md', desc: 'SIRUP/APBD schema & audit formulas', href: 'https://github.com/farkhanmaul/publicspend/blob/main/docs/DATA_DICTIONARY.md' },
-  { name: 'DECISIONS.md', desc: 'ADRs & Rp 0/mo privacy trade-offs', href: 'https://github.com/farkhanmaul/publicspend/blob/main/docs/DECISIONS.md' },
-  { name: 'TESTING.md', desc: '94% pytest coverage & recall assertions', href: 'https://github.com/farkhanmaul/publicspend/blob/main/docs/TESTING.md' },
-  { name: 'AI_DISCLOSURE.md', desc: 'Transparent AI-assisted workflow', href: 'https://github.com/farkhanmaul/publicspend/blob/main/docs/AI_DISCLOSURE.md' },
-  { name: 'LIMITATIONS.md', desc: 'Scope boundaries & auditor judgment', href: 'https://github.com/farkhanmaul/publicspend/blob/main/docs/LIMITATIONS.md' },
+  { name: 'PRD.md', desc: 'Masalah bisnis, target pengguna & spesifikasi fitur', href: 'https://github.com/farkhanmaul/publicspend/blob/main/docs/PRD.md' },
+  { name: 'ARCHITECTURE.md', desc: 'Arsitektur mesin Python + Dashboard Edge Cloudflare', href: 'https://github.com/farkhanmaul/publicspend/blob/main/docs/ARCHITECTURE.md' },
+  { name: 'DATA_DICTIONARY.md', desc: 'Struktur kolom SIRUP/APBD & rumus indikator audit', href: 'https://github.com/farkhanmaul/publicspend/blob/main/docs/DATA_DICTIONARY.md' },
+  { name: 'DECISIONS.md', desc: 'Catatan keputusan teknis (ADR) & efisiensi biaya Rp 0/bln', href: 'https://github.com/farkhanmaul/publicspend/blob/main/docs/DECISIONS.md' },
+  { name: 'TESTING.md', desc: 'Pengujian otomatis pytest (94% coverage) & validasi anomali', href: 'https://github.com/farkhanmaul/publicspend/blob/main/docs/TESTING.md' },
+  { name: 'AI_DISCLOSURE.md', desc: 'Transparansi pemanfaatan AI & verifikasi manusia', href: 'https://github.com/farkhanmaul/publicspend/blob/main/docs/AI_DISCLOSURE.md' },
+  { name: 'LIMITATIONS.md', desc: 'Batasan prototipe & kewajiban validasi pemeriksa', href: 'https://github.com/farkhanmaul/publicspend/blob/main/docs/LIMITATIONS.md' },
 ];
 ---
 
 <!doctype html>
-<html lang="en" data-theme="light">
+<html lang="id" data-theme="light">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>PublicSpend — Public Budget &amp; Procurement Audit Intelligence</title>
+    <title>PantauUang — Intelijen Audit Anggaran &amp; Pengadaan Publik</title>
     <meta
       name="description"
-      content="Deterministic public budget and procurement audit analytics dashboard — duplicate detection, IQR/Z-score outliers, vendor concentration HHI, split-purchase flags, and client-side CSV analysis."
+      content="Dashboard analitik deterministik untuk skrining anggaran dan pengadaan publik: deteksi transaksi ganda, outlier harga (IQR/Z-score), konsentrasi penyedia (HHI), indikasi pecah paket di bawah Rp 200 Juta, dan unggah CSV privat lokal."
     />
-    <link rel="canonical" href="https://publicspend.farkhanmaul.id/" />
+    <link rel="canonical" href="https://pantauuang.farkhanmaul.id/" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="PublicSpend — Public Budget & Procurement Audit Intelligence" />
-    <meta property="og:description" content="From raw public procurement tables to deterministic, evidence-backed preliminary audit insights. Built with Python, Astro 7 & Apache ECharts." />
-    <meta property="og:url" content="https://publicspend.farkhanmaul.id/" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:title" content="PantauUang — Intelijen Audit Anggaran & Pengadaan Publik" />
+    <meta property="og:description" content="Dari data mentah pengadaan publik menjadi indikasi risiko audit awal yang terukur dan bisa ditelusuri. Dibangun dengan Python (PyPI: publicspend), Astro 7 & Apache ECharts." />
+    <meta property="og:url" content="https://pantauuang.farkhanmaul.id/" />
     <meta name="twitter:card" content="summary_large_image" />
     <script is:inline type="application/ld+json" set:html={JSON.stringify(schema)} />
     <script is:inline id="initial-report" type="application/json" set:html={JSON.stringify(report)} />
@@ -61,16 +64,16 @@ const docs = [
       <div class="container topbar-inner">
         <a class="brand" href="/">
           <img src="/favicon.svg" alt="" width="26" height="26" />
-          <span>PublicSpend</span>
-          <span class="brand-sub">v0.1 · SPKN Prototype</span>
+          <span>PantauUang</span>
+          <span class="brand-sub">v0.1 · Prototipe SPKN</span>
         </a>
         <div class="top-actions no-print">
-          <label class="btn btn-primary" for="csv-upload">Upload CSV (Local)</label>
+          <label class="btn btn-primary" for="csv-upload">Unggah CSV Lokal</label>
           <input type="file" id="csv-upload" class="file-input-hidden" accept=".csv,text/csv" />
-          <a class="btn" href="/data/publicspend_synthetic_2026.csv" download="publicspend_synthetic_2026.csv">Sample CSV</a>
-          <button type="button" class="btn" id="export-memo-btn">Export Memo (.md)</button>
-          <button type="button" class="btn" id="print-btn">Print PDF</button>
-          <button type="button" class="btn" id="theme-btn" aria-label="Toggle color theme">🌙 Dark</button>
+          <a class="btn" href="/data/publicspend_synthetic_2026.csv" download="pantauuang_sintetis_2026.csv">Contoh CSV</a>
+          <button type="button" class="btn" id="export-memo-btn">Ekspor Kertas Kerja (.md)</button>
+          <button type="button" class="btn" id="print-btn">Cetak PDF</button>
+          <button type="button" class="btn" id="theme-btn" aria-label="Ganti tema gelap atau terang">🌙 Gelap</button>
         </div>
       </div>
     </header>
@@ -78,85 +81,85 @@ const docs = [
     <main class="container">
       <div class="disclaimer" role="note">
         <span>
-          <strong>Independent Analytical Prototype:</strong> Default view uses a deterministic synthetic FY2026 dataset modeled on Indonesian SIRUP/APBD procurement fields — not an official BPK or government audit report. Uploaded CSVs stay 100% private in your browser.
+          <strong>Prototipe Analitik Independen:</strong> Tampilan bawaan memakai dataset sintetis TA 2026 bermodel skema SIRUP/APBD — <em>bukan</em> laporan resmi BPK atau instansi pemerintah. Jika Anda mengunggah CSV sendiri, seluruh proses berjalan 100% lokal di browser (data tidak dikirim ke server).
         </span>
-        <span class="source-pill" id="source-pill">Default Synthetic Dataset (FY2026 · {k.package_count} pkgs)</span>
+        <span class="source-pill" id="source-pill">Dataset Sintetis TA 2026 · {k.package_count} paket</span>
       </div>
 
       <section class="hero-head">
         <div>
-          <h1>Public Budget &amp; Procurement Audit Intelligence</h1>
+          <h1>PantauUang — Intelijen Audit Anggaran &amp; Pengadaan</h1>
           <p class="hero-sub">
-            Preliminary Analytical Procedures (PAP) engine for budget absorption, duplicate billing, IQR/Z-score outliers, HHI vendor concentration, and direct-procurement split-purchase screening.
+            Alat bantu <em>Prosedur Analitis Awal (PAP)</em> untuk menyaring serapan anggaran, indikasi transaksi ganda, anomali nilai paket (IQR &amp; Z-score), konsentrasi penyedia (HHI), dan pola pemecahan paket di bawah batas Rp 200 Juta.
           </p>
         </div>
         <div class="top-actions no-print">
           <a class="btn" href="https://pypi.org/project/publicspend/" target="_blank" rel="noopener noreferrer">PyPI: publicspend ↗</a>
-          <a class="btn" href="https://github.com/farkhanmaul/publicspend" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
+          <a class="btn" href="https://github.com/farkhanmaul/publicspend" target="_blank" rel="noopener noreferrer">Repo GitHub ↗</a>
         </div>
       </section>
 
-      <section class="kpi-grid" aria-label="Executive financial KPIs">
+      <section class="kpi-grid" aria-label="Ringkasan indikator keuangan utama">
         <article class="kpi-card">
-          <span class="kpi-label">Total Budget Ceiling (Pagu)</span>
+          <span class="kpi-label">Total Pagu Anggaran</span>
           <strong class="kpi-val" id="kpi-budget">{formatIdr(k.total_budget_idr)}</strong>
-          <span class="kpi-sub">FY2026 consolidated scope</span>
+          <span class="kpi-sub">Cakupan konsolidasi TA 2026</span>
         </article>
         <article class="kpi-card good">
-          <span class="kpi-label">Total Realization</span>
+          <span class="kpi-label">Total Realisasi Belanja</span>
           <strong class="kpi-val" id="kpi-realization">{formatIdr(k.total_realization_idr)}</strong>
-          <span class="kpi-sub" id="kpi-absorption">{k.absorption_pct}% absorption · Q4 {k.q4_spending_share_pct}%</span>
+          <span class="kpi-sub" id="kpi-absorption">Serapan {k.absorption_pct}% · Porsi Q4 {k.q4_spending_share_pct}%</span>
         </article>
         <article class="kpi-card">
-          <span class="kpi-label">Procurement Scope</span>
-          <strong class="kpi-val" id="kpi-packages">{k.package_count.toLocaleString()} pkgs</strong>
-          <span class="kpi-sub" id="kpi-vendors">{k.agency_count} agencies · {k.vendor_count} vendors</span>
+          <span class="kpi-label">Cakupan Paket Pengadaan</span>
+          <strong class="kpi-val" id="kpi-packages">{k.package_count.toLocaleString('id-ID')} paket</strong>
+          <span class="kpi-sub" id="kpi-vendors">{k.agency_count} OPD/Instansi · {k.vendor_count} penyedia</span>
         </article>
         <article class="kpi-card risk">
-          <span class="kpi-label">Packages Requiring Review</span>
-          <strong class="kpi-val" id="kpi-flagged">{k.flagged_package_count} flagged</strong>
-          <span class="kpi-sub" id="kpi-completeness">{k.data_completeness_pct}% data completeness</span>
+          <span class="kpi-label">Paket Perlu Ditelaah</span>
+          <strong class="kpi-val" id="kpi-flagged">{k.flagged_package_count} paket</strong>
+          <span class="kpi-sub" id="kpi-completeness">Kelengkapan data {k.data_completeness_pct}%</span>
         </article>
       </section>
 
-      <section class="rule-strip" aria-label="Automated audit rule summary">
-        <div class="rule-pill"><span class="rule-num" id="rs-dup">{rs.duplicate_pairs}</span><span class="rule-lbl">Duplicate Pairs</span></div>
-        <div class="rule-pill"><span class="rule-num" id="rs-out">{rs.statistical_outliers}</span><span class="rule-lbl">Statistical Outliers</span></div>
-        <div class="rule-pill"><span class="rule-num" id="rs-split">{rs.split_purchase_clusters}</span><span class="rule-lbl">Split-Purchase Clusters</span></div>
-        <div class="rule-pill"><span class="rule-num" id="rs-conc">{rs.high_concentration_agencies}</span><span class="rule-lbl">High-HHI Agencies</span></div>
-        <div class="rule-pill"><span class="rule-num" id="rs-over">{rs.budget_overruns}</span><span class="rule-lbl">Budget Overruns</span></div>
-        <div class="rule-pill"><span class="rule-num" id="rs-inc">{rs.incomplete_records}</span><span class="rule-lbl">Incomplete Rows</span></div>
+      <section class="rule-strip" aria-label="Ringkasan 6 alarm risiko otomatis">
+        <div class="rule-pill"><span class="rule-num" id="rs-dup">{rs.duplicate_pairs}</span><span class="rule-lbl">Indikasi Transaksi Ganda</span></div>
+        <div class="rule-pill"><span class="rule-num" id="rs-out">{rs.statistical_outliers}</span><span class="rule-lbl">Outlier Nilai Paket</span></div>
+        <div class="rule-pill"><span class="rule-num" id="rs-split">{rs.split_purchase_clusters}</span><span class="rule-lbl">Klaster Pecah Paket (&lt;200 Jt)</span></div>
+        <div class="rule-pill"><span class="rule-num" id="rs-conc">{rs.high_concentration_agencies}</span><span class="rule-lbl">OPD Konsentrasi Tinggi</span></div>
+        <div class="rule-pill"><span class="rule-num" id="rs-over">{rs.budget_overruns}</span><span class="rule-lbl">Melebihi Pagu</span></div>
+        <div class="rule-pill"><span class="rule-num" id="rs-inc">{rs.incomplete_records}</span><span class="rule-lbl">Data Tidak Lengkap</span></div>
       </section>
 
-      <section class="chart-grid" aria-label="Interactive analytical charts">
+      <section class="chart-grid" aria-label="Grafik analitik interaktif">
         <article class="panel">
           <div class="panel-head">
-            <h2 class="panel-title">Budget vs. Realization by Agency (Top 8)</h2>
-            <span class="panel-note">Rp Miliar (M)</span>
+            <h2 class="panel-title">Pagu vs Realisasi per Instansi (Top 8)</h2>
+            <span class="panel-note">Dalam Rp Miliar (M)</span>
           </div>
           <div id="chart-agency" class="chart-box"></div>
         </article>
 
         <article class="panel">
           <div class="panel-head">
-            <h2 class="panel-title">Quarterly Absorption &amp; Q4 Surge Check</h2>
-            <span class="panel-note">Amber if Q4 &ge; 35%</span>
+            <h2 class="panel-title">Tren Serapan Kuartalan &amp; Lonjakan Q4</h2>
+            <span class="panel-note">Kuning jika porsi Q4 &ge; 35%</span>
           </div>
           <div id="chart-quarter" class="chart-box"></div>
         </article>
 
         <article class="panel">
           <div class="panel-head">
-            <h2 class="panel-title">Top Vendors by Disbursed Value</h2>
-            <span class="panel-note">Vendor concentration screen</span>
+            <h2 class="panel-title">Penyedia Terbesar Berdasarkan Nilai Kontrak</h2>
+            <span class="panel-note">Skrining dominasi penyedia</span>
           </div>
           <div id="chart-vendors" class="chart-box"></div>
         </article>
 
         <article class="panel">
           <div class="panel-head">
-            <h2 class="panel-title">Package Outliers &amp; Rp 200 Jt Threshold</h2>
-            <span class="panel-note">IQR + Z-score &amp; split-purchase zone</span>
+            <h2 class="panel-title">Sebaran Anomali &amp; Garis Batas Rp 200 Juta</h2>
+            <span class="panel-note">Outlier IQR/Z-score &amp; zona pecah paket</span>
           </div>
           <div id="chart-scatter" class="chart-box"></div>
         </article>
@@ -164,29 +167,29 @@ const docs = [
 
       <section class="panel section-block" aria-labelledby="flagged-heading">
         <div class="panel-head">
-          <h2 id="flagged-heading" class="panel-title">Packages Requiring Audit Review (Evidence-Backed Flags)</h2>
-          <span class="panel-note" id="flagged-count-note">Showing {report.flagged_packages.length} flagged packages</span>
+          <h2 id="flagged-heading" class="panel-title">Daftar Paket Perlu Ditelaah (Berbasis Aturan Terukur)</h2>
+          <span class="panel-note" id="flagged-count-note">Menampilkan {report.flagged_packages.length} paket terindikasi</span>
         </div>
         <div class="controls-row no-print">
-          <input type="search" id="flagged-search" class="input" placeholder="Search package ID, agency, vendor, or reason..." aria-label="Filter flagged packages" />
-          <select id="flagged-rule" class="select" aria-label="Filter by audit rule">
-            <option value="">All Risk Rules</option>
-            <option value="Duplicate">Duplicate / Near-Duplicate</option>
-            <option value="Outlier">Statistical Outlier</option>
-            <option value="Split-Purchase">Split-Purchase (&lt; Rp 200 Jt)</option>
-            <option value="Budget Overrun">Budget Overrun</option>
-            <option value="Data Quality">Data Quality</option>
+          <input type="search" id="flagged-search" class="input" placeholder="Cari ID paket, OPD, penyedia, atau alasan risiko..." aria-label="Filter paket perlu ditelaah" />
+          <select id="flagged-rule" class="select" aria-label="Filter menurut jenis risiko">
+            <option value="">Semua Indikator Risiko</option>
+            <option value="Duplicate">Transaksi Ganda / Mirip</option>
+            <option value="Outlier">Outlier Nilai Paket</option>
+            <option value="Split-Purchase">Indikasi Pecah Paket (&lt; Rp 200 Jt)</option>
+            <option value="Budget Overrun">Realisasi Melebihi Pagu</option>
+            <option value="Data Quality">Kualitas / Kelengkapan Data</option>
           </select>
         </div>
         <div class="table-wrap">
           <table>
             <thead>
               <tr>
-                <th>Package ID</th>
-                <th>Package · Agency · Vendor</th>
-                <th>Realization</th>
-                <th>Risk Score</th>
-                <th>Triggered Rule &amp; Traceable Explanation</th>
+                <th>ID Paket</th>
+                <th>Nama Paket · Instansi · Penyedia</th>
+                <th>Realisasi</th>
+                <th>Skor Risiko</th>
+                <th>Indikator &amp; Penjelasan Aturan</th>
               </tr>
             </thead>
             <tbody id="flagged-tbody"></tbody>
@@ -196,19 +199,19 @@ const docs = [
 
       <section class="panel section-block" aria-labelledby="agency-heading">
         <div class="panel-head">
-          <h2 id="agency-heading" class="panel-title">Agency Absorption &amp; Vendor Concentration Matrix (HHI)</h2>
-          <span class="panel-note">High concentration: HHI &ge; 2500 or single vendor &ge; 40%</span>
+          <h2 id="agency-heading" class="panel-title">Matriks Serapan &amp; Konsentrasi Penyedia per Instansi (HHI)</h2>
+          <span class="panel-note">Konsentrasi tinggi: HHI &ge; 2.500 atau 1 penyedia &ge; 40%</span>
         </div>
         <div class="table-wrap">
           <table>
             <thead>
               <tr>
-                <th>Agency / SKPD</th>
-                <th>Budget Ceiling</th>
-                <th>Realization (%)</th>
-                <th>Pkgs / Vendors</th>
-                <th>HHI</th>
-                <th>Concentration &amp; Top Vendor</th>
+                <th>Instansi / OPD</th>
+                <th>Pagu Anggaran</th>
+                <th>Realisasi (%)</th>
+                <th>Paket / Penyedia</th>
+                <th>Skor HHI</th>
+                <th>Status &amp; Penyedia Dominan</th>
               </tr>
             </thead>
             <tbody id="agency-tbody"></tbody>
@@ -218,8 +221,8 @@ const docs = [
 
       <section class="panel section-block" aria-labelledby="docs-heading">
         <div class="panel-head">
-          <h2 id="docs-heading" class="panel-title">Governance, Architecture &amp; Methodology Docs</h2>
-          <span class="panel-note">7 transparent engineering &amp; audit artifacts</span>
+          <h2 id="docs-heading" class="panel-title">Dokumentasi Tata Kelola, Arsitektur &amp; Metodologi</h2>
+          <span class="panel-note">7 dokumen teknis &amp; batasan audit transparan</span>
         </div>
         <div class="docs-grid">
           {docs.map((d) => (
@@ -234,10 +237,10 @@ const docs = [
 
     <footer class="site-footer">
       <div class="container footer-row">
-        <span>Built by <strong>M. Farkhan Maulana</strong> · Python Engine (`pip install publicspend`) + Astro 7 + Apache ECharts 6 on Cloudflare Pages.</span>
+        <span>Dikembangkan oleh <strong>M. Farkhan Maulana</strong> · Mesin Python (<code>pip install publicspend</code>) + Astro 7 + Apache ECharts 6 di Cloudflare Pages.</span>
         <div class="footer-links">
           <a href="https://farkhanmaul.id">farkhanmaul.id</a>
-          <a href="https://farkhanmaul.id/work/">Work With Me</a>
+          <a href="https://farkhanmaul.id/work/">Kerja Sama</a>
           <a href="https://github.com/farkhanmaul/publicspend" target="_blank" rel="noopener noreferrer">GitHub</a>
           <a href="https://pypi.org/project/publicspend/" target="_blank" rel="noopener noreferrer">PyPI</a>
         </div>
