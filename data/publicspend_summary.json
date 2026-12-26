@@ -1,0 +1,3370 @@
+{
+  "meta": {
+    "disclaimer": "Independent Analytical Prototype using synthetic SIRUP/APBD-structured dataset. Not an official BPK or government audit report.",
+    "record_count": 590,
+    "schema_columns": [
+      "package_id",
+      "fiscal_year",
+      "quarter",
+      "agency",
+      "category",
+      "procurement_method",
+      "package_name",
+      "vendor_id",
+      "vendor_name",
+      "budget_idr",
+      "realization_idr",
+      "contract_date",
+      "province"
+    ]
+  },
+  "kpis": {
+    "total_budget_idr": 204059200000.0,
+    "total_realization_idr": 186510800000.0,
+    "absorption_pct": 91.4,
+    "package_count": 590,
+    "agency_count": 12,
+    "vendor_count": 80,
+    "flagged_package_count": 30,
+    "data_completeness_pct": 99.89,
+    "q4_spending_share_pct": 41.5
+  },
+  "rule_summary": {
+    "duplicate_pairs": 14,
+    "statistical_outliers": 6,
+    "split_purchase_clusters": 3,
+    "budget_overruns": 3,
+    "incomplete_records": 4,
+    "high_concentration_agencies": 1
+  },
+  "agencies": [
+    {
+      "agency": "Dinas Kesehatan Provinsi",
+      "province": "Jawa Barat",
+      "budget_idr": 25375000000.0,
+      "realization_idr": 23331200000.0,
+      "absorption_pct": 91.95,
+      "package_count": 68,
+      "vendor_count": 50,
+      "hhi": 437.1,
+      "top_vendor": "UD Pilar Logistik",
+      "top_vendor_share_pct": 13.0,
+      "concentration_level": "Low"
+    },
+    {
+      "agency": "Sekretariat Daerah \u2014 Bagian Umum",
+      "province": "DKI Jakarta",
+      "budget_idr": 20839500000.0,
+      "realization_idr": 19063000000.0,
+      "absorption_pct": 91.48,
+      "package_count": 59,
+      "vendor_count": 44,
+      "hhi": 435.7,
+      "top_vendor": "Koperasi Maju Teknika",
+      "top_vendor_share_pct": 8.9,
+      "concentration_level": "Low"
+    },
+    {
+      "agency": "Dinas Pekerjaan Umum & Penataan Ruang",
+      "province": "DKI Jakarta",
+      "budget_idr": 19876700000.0,
+      "realization_idr": 18654400000.0,
+      "absorption_pct": 93.85,
+      "package_count": 49,
+      "vendor_count": 36,
+      "hhi": 1623.9,
+      "top_vendor": "PT Gema Perkasa",
+      "top_vendor_share_pct": 37.3,
+      "concentration_level": "Moderate"
+    },
+    {
+      "agency": "Dinas Perhubungan",
+      "province": "Jawa Timur",
+      "budget_idr": 19515800000.0,
+      "realization_idr": 17767300000.0,
+      "absorption_pct": 91.04,
+      "package_count": 62,
+      "vendor_count": 42,
+      "hhi": 431.2,
+      "top_vendor": "CV Karya Perkasa",
+      "top_vendor_share_pct": 10.7,
+      "concentration_level": "Low"
+    },
+    {
+      "agency": "Dinas Pertanian & Ketahanan Pangan",
+      "province": "Sulawesi Selatan",
+      "budget_idr": 17539600000.0,
+      "realization_idr": 15745800000.0,
+      "absorption_pct": 89.77,
+      "package_count": 53,
+      "vendor_count": 35,
+      "hhi": 471.6,
+      "top_vendor": "PT Persada Medika",
+      "top_vendor_share_pct": 9.0,
+      "concentration_level": "Low"
+    },
+    {
+      "agency": "Badan Pengelolaan Keuangan & Aset Daerah",
+      "province": "DI Yogyakarta",
+      "budget_idr": 16315300000.0,
+      "realization_idr": 14904900000.0,
+      "absorption_pct": 91.36,
+      "package_count": 37,
+      "vendor_count": 29,
+      "hhi": 588.1,
+      "top_vendor": "Koperasi Bhakti Konsultan",
+      "top_vendor_share_pct": 11.5,
+      "concentration_level": "Low"
+    },
+    {
+      "agency": "Dinas Koperasi, UKM & Perdagangan",
+      "province": "Kalimantan Timur",
+      "budget_idr": 16192500000.0,
+      "realization_idr": 14582200000.0,
+      "absorption_pct": 90.06,
+      "package_count": 54,
+      "vendor_count": 37,
+      "hhi": 617.6,
+      "top_vendor": "UD Cipta Jaya",
+      "top_vendor_share_pct": 16.4,
+      "concentration_level": "Low"
+    },
+    {
+      "agency": "Dinas Komunikasi, Informatika & Statistik",
+      "province": "DKI Jakarta",
+      "budget_idr": 15081700000.0,
+      "realization_idr": 13988000000.0,
+      "absorption_pct": 92.75,
+      "package_count": 39,
+      "vendor_count": 16,
+      "hhi": 3583.6,
+      "top_vendor": "PT Nusantara Digital Solusi",
+      "top_vendor_share_pct": 56.2,
+      "concentration_level": "High"
+    },
+    {
+      "agency": "Dinas Lingkungan Hidup",
+      "province": "Bali",
+      "budget_idr": 14505000000.0,
+      "realization_idr": 13288800000.0,
+      "absorption_pct": 91.62,
+      "package_count": 40,
+      "vendor_count": 30,
+      "hhi": 644.5,
+      "top_vendor": "Koperasi Bhakti Perkasa",
+      "top_vendor_share_pct": 13.3,
+      "concentration_level": "Low"
+    },
+    {
+      "agency": "Dinas Sosial",
+      "province": "Sumatera Utara",
+      "budget_idr": 14368100000.0,
+      "realization_idr": 13251900000.0,
+      "absorption_pct": 92.23,
+      "package_count": 41,
+      "vendor_count": 28,
+      "hhi": 595.9,
+      "top_vendor": "UD Pilar Logistik",
+      "top_vendor_share_pct": 9.5,
+      "concentration_level": "Low"
+    },
+    {
+      "agency": "Dinas Pendidikan & Kebudayaan",
+      "province": "Jawa Tengah",
+      "budget_idr": 14500500000.0,
+      "realization_idr": 13056400000.0,
+      "absorption_pct": 90.04,
+      "package_count": 49,
+      "vendor_count": 36,
+      "hhi": 471.3,
+      "top_vendor": "PT Cipta Konstruksi",
+      "top_vendor_share_pct": 10.4,
+      "concentration_level": "Low"
+    },
+    {
+      "agency": "Dinas Perumahan Rakyat & Kawasan Permukiman",
+      "province": "Banten",
+      "budget_idr": 9949500000.0,
+      "realization_idr": 8876900000.0,
+      "absorption_pct": 89.22,
+      "package_count": 39,
+      "vendor_count": 29,
+      "hhi": 654.4,
+      "top_vendor": "UD Bintang Perkasa",
+      "top_vendor_share_pct": 12.6,
+      "concentration_level": "Low"
+    }
+  ],
+  "quarterly": [
+    {
+      "quarter": "Q1",
+      "budget_idr": 24857100000.0,
+      "realization_idr": 22108200000.0,
+      "packages": 83,
+      "share_pct": 11.9
+    },
+    {
+      "quarter": "Q2",
+      "budget_idr": 42379500000.0,
+      "realization_idr": 39275000000.0,
+      "packages": 138,
+      "share_pct": 21.1
+    },
+    {
+      "quarter": "Q3",
+      "budget_idr": 52677900000.0,
+      "realization_idr": 47651400000.0,
+      "packages": 143,
+      "share_pct": 25.5
+    },
+    {
+      "quarter": "Q4",
+      "budget_idr": 84144700000.0,
+      "realization_idr": 77476200000.0,
+      "packages": 226,
+      "share_pct": 41.5
+    }
+  ],
+  "methods": [
+    {
+      "method": "Tender",
+      "budget_idr": 107460400000.0,
+      "realization_idr": 98601800000.0,
+      "packages": 166
+    },
+    {
+      "method": "E-Purchasing",
+      "budget_idr": 69693800000.0,
+      "realization_idr": 63320400000.0,
+      "packages": 248
+    },
+    {
+      "method": "Pengadaan Langsung",
+      "budget_idr": 17401900000.0,
+      "realization_idr": 15771000000.0,
+      "packages": 153
+    },
+    {
+      "method": "Penunjukan Langsung",
+      "budget_idr": 9503100000.0,
+      "realization_idr": 8817600000.0,
+      "packages": 23
+    }
+  ],
+  "top_vendors": [
+    {
+      "vendor_name": "PT Nusantara Digital Solusi",
+      "realization_idr": 7861700000.0,
+      "share_pct": 4.22,
+      "packages": 22,
+      "agency_count": 1
+    },
+    {
+      "vendor_name": "PT Gema Perkasa",
+      "realization_idr": 7766900000.0,
+      "share_pct": 4.16,
+      "packages": 7,
+      "agency_count": 6
+    },
+    {
+      "vendor_name": "CV Mitra Makmur",
+      "realization_idr": 5733800000.0,
+      "share_pct": 3.07,
+      "packages": 8,
+      "agency_count": 7
+    },
+    {
+      "vendor_name": "UD Pilar Logistik",
+      "realization_idr": 5690200000.0,
+      "share_pct": 3.05,
+      "packages": 9,
+      "agency_count": 7
+    },
+    {
+      "vendor_name": "UD Nusantara Abadi",
+      "realization_idr": 5000400000.0,
+      "share_pct": 2.68,
+      "packages": 11,
+      "agency_count": 6
+    },
+    {
+      "vendor_name": "PT Pilar Abadi",
+      "realization_idr": 4942800000.0,
+      "share_pct": 2.65,
+      "packages": 12,
+      "agency_count": 8
+    },
+    {
+      "vendor_name": "PT Bintang Medika",
+      "realization_idr": 4184800000.0,
+      "share_pct": 2.24,
+      "packages": 16,
+      "agency_count": 9
+    },
+    {
+      "vendor_name": "PT Persada Medika",
+      "realization_idr": 4030500000.0,
+      "share_pct": 2.16,
+      "packages": 10,
+      "agency_count": 5
+    },
+    {
+      "vendor_name": "CV Karya Perkasa",
+      "realization_idr": 3851800000.0,
+      "share_pct": 2.07,
+      "packages": 7,
+      "agency_count": 4
+    },
+    {
+      "vendor_name": "UD Sejahtera Jaya",
+      "realization_idr": 3568800000.0,
+      "share_pct": 1.91,
+      "packages": 11,
+      "agency_count": 9
+    },
+    {
+      "vendor_name": "Koperasi Sejahtera Jaya",
+      "realization_idr": 3515600000.0,
+      "share_pct": 1.88,
+      "packages": 10,
+      "agency_count": 7
+    },
+    {
+      "vendor_name": "PT Cakrawala Konstruksi",
+      "realization_idr": 3405300000.0,
+      "share_pct": 1.83,
+      "packages": 8,
+      "agency_count": 6
+    },
+    {
+      "vendor_name": "UD Cipta Jaya",
+      "realization_idr": 3399100000.0,
+      "share_pct": 1.82,
+      "packages": 7,
+      "agency_count": 5
+    },
+    {
+      "vendor_name": "UD Lestari Makmur",
+      "realization_idr": 3372700000.0,
+      "share_pct": 1.81,
+      "packages": 7,
+      "agency_count": 7
+    },
+    {
+      "vendor_name": "CV Gema Logistik",
+      "realization_idr": 3356300000.0,
+      "share_pct": 1.8,
+      "packages": 8,
+      "agency_count": 6
+    }
+  ],
+  "category_thresholds": {
+    "Office Operations & Consumables": {
+      "median": 82600000.0,
+      "iqr_upper": 208100000.0,
+      "mean": 99329752.07,
+      "stdev": 107410756.07
+    },
+    "Medical Supplies & Equipment": {
+      "median": 360850000.0,
+      "iqr_upper": 903187500.0,
+      "mean": 379984482.76,
+      "stdev": 301178096.18
+    },
+    "Road & Civil Construction": {
+      "median": 736050000.0,
+      "iqr_upper": 1858725000.0,
+      "mean": 784224038.46,
+      "stdev": 660287052.45
+    },
+    "IT & Digital Infrastructure": {
+      "median": 197350000.0,
+      "iqr_upper": 500112500.0,
+      "mean": 207834090.91,
+      "stdev": 225374675.86
+    },
+    "Consulting & Training Services": {
+      "median": 177100000.0,
+      "iqr_upper": 428100000.0,
+      "mean": 183079487.18,
+      "stdev": 159761608.48
+    }
+  },
+  "flagged_packages": [
+    {
+      "package_id": "SIRUP-2026-0570",
+      "quarter": "Q4",
+      "agency": "Dinas Pekerjaan Umum & Penataan Ruang",
+      "category": "Office Operations & Consumables",
+      "procurement_method": "Pengadaan Langsung",
+      "package_name": "Pengadaan Paket Penunjang Bagian 4",
+      "vendor_name": "CV Pilar Sejahtera",
+      "budget_idr": 198500000.0,
+      "realization_idr": 197400000.0,
+      "contract_date": "2026-11-19",
+      "risk_score": 55,
+      "rules": [
+        "Duplicate",
+        "Split-Purchase"
+      ],
+      "reasons": [
+        "Near-duplicate of SIRUP-2026-0569 (5d apart, amount within 0.91%)",
+        "4 Pengadaan Langsung packages in Q4 (Office Operations & Consumables) to CV Pilar Sejahtera each just below Rp 200 Jt (combined Rp 778.8 Jt)"
+      ]
+    },
+    {
+      "package_id": "SIRUP-2026-0574",
+      "quarter": "Q3",
+      "agency": "Dinas Pendidikan & Kebudayaan",
+      "category": "IT & Digital Infrastructure",
+      "procurement_method": "Pengadaan Langsung",
+      "package_name": "Pengadaan Paket Penunjang Bagian 4",
+      "vendor_name": "CV Cipta Teknika",
+      "budget_idr": 198500000.0,
+      "realization_idr": 197400000.0,
+      "contract_date": "2026-08-27",
+      "risk_score": 55,
+      "rules": [
+        "Duplicate",
+        "Split-Purchase"
+      ],
+      "reasons": [
+        "Near-duplicate of SIRUP-2026-0573 (5d apart, amount within 0.91%)",
+        "4 Pengadaan Langsung packages in Q3 (IT & Digital Infrastructure) to CV Cipta Teknika each just below Rp 200 Jt (combined Rp 778.8 Jt)"
+      ]
+    },
+    {
+      "package_id": "SIRUP-2026-0569",
+      "quarter": "Q4",
+      "agency": "Dinas Pekerjaan Umum & Penataan Ruang",
+      "category": "Office Operations & Consumables",
+      "procurement_method": "Pengadaan Langsung",
+      "package_name": "Pengadaan Paket Penunjang Bagian 3",
+      "vendor_name": "CV Pilar Sejahtera",
+      "budget_idr": 198500000.0,
+      "realization_idr": 195600000.0,
+      "contract_date": "2026-11-14",
+      "risk_score": 55,
+      "rules": [
+        "Duplicate",
+        "Split-Purchase"
+      ],
+      "reasons": [
+        "Near-duplicate of SIRUP-2026-0568 (5d apart, amount within 0.92%)",
+        "4 Pengadaan Langsung packages in Q4 (Office Operations & Consumables) to CV Pilar Sejahtera each just below Rp 200 Jt (combined Rp 778.8 Jt)"
+      ]
+    },
+    {
+      "package_id": "SIRUP-2026-0573",
+      "quarter": "Q3",
+      "agency": "Dinas Pendidikan & Kebudayaan",
+      "category": "IT & Digital Infrastructure",
+      "procurement_method": "Pengadaan Langsung",
+      "package_name": "Pengadaan Paket Penunjang Bagian 3",
+      "vendor_name": "CV Cipta Teknika",
+      "budget_idr": 198500000.0,
+      "realization_idr": 195600000.0,
+      "contract_date": "2026-08-22",
+      "risk_score": 55,
+      "rules": [
+        "Duplicate",
+        "Split-Purchase"
+      ],
+      "reasons": [
+        "Near-duplicate of SIRUP-2026-0572 (5d apart, amount within 0.92%)",
+        "4 Pengadaan Langsung packages in Q3 (IT & Digital Infrastructure) to CV Cipta Teknika each just below Rp 200 Jt (combined Rp 778.8 Jt)"
+      ]
+    },
+    {
+      "package_id": "SIRUP-2026-0577",
+      "quarter": "Q4",
+      "agency": "Sekretariat Daerah \u2014 Bagian Umum",
+      "category": "Office Operations & Consumables",
+      "procurement_method": "Pengadaan Langsung",
+      "package_name": "Pengadaan Paket Penunjang Bagian 3",
+      "vendor_name": "PT Gema Makmur",
+      "budget_idr": 198500000.0,
+      "realization_idr": 195600000.0,
+      "contract_date": "2026-10-28",
+      "risk_score": 55,
+      "rules": [
+        "Duplicate",
+        "Split-Purchase"
+      ],
+      "reasons": [
+        "Near-duplicate of SIRUP-2026-0576 (5d apart, amount within 0.92%)",
+        "3 Pengadaan Langsung packages in Q4 (Office Operations & Consumables) to PT Gema Makmur each just below Rp 200 Jt (combined Rp 581.4 Jt)"
+      ]
+    },
+    {
+      "package_id": "SIRUP-2026-0568",
+      "quarter": "Q4",
+      "agency": "Dinas Pekerjaan Umum & Penataan Ruang",
+      "category": "Office Operations & Consumables",
+      "procurement_method": "Pengadaan Langsung",
+      "package_name": "Pengadaan Paket Penunjang Bagian 2",
+      "vendor_name": "CV Pilar Sejahtera",
+      "budget_idr": 198500000.0,
+      "realization_idr": 193800000.0,
+      "contract_date": "2026-11-09",
+      "risk_score": 55,
+      "rules": [
+        "Duplicate",
+        "Split-Purchase"
+      ],
+      "reasons": [
+        "Near-duplicate of SIRUP-2026-0567 (5d apart, amount within 0.93%)",
+        "4 Pengadaan Langsung packages in Q4 (Office Operations & Consumables) to CV Pilar Sejahtera each just below Rp 200 Jt (combined Rp 778.8 Jt)"
+      ]
+    },
+    {
+      "package_id": "SIRUP-2026-0572",
+      "quarter": "Q3",
+      "agency": "Dinas Pendidikan & Kebudayaan",
+      "category": "IT & Digital Infrastructure",
+      "procurement_method": "Pengadaan Langsung",
+      "package_name": "Pengadaan Paket Penunjang Bagian 2",
+      "vendor_name": "CV Cipta Teknika",
+      "budget_idr": 198500000.0,
+      "realization_idr": 193800000.0,
+      "contract_date": "2026-08-17",
+      "risk_score": 55,
+      "rules": [
+        "Duplicate",
+        "Split-Purchase"
+      ],
+      "reasons": [
+        "Near-duplicate of SIRUP-2026-0571 (5d apart, amount within 0.93%)",
+        "4 Pengadaan Langsung packages in Q3 (IT & Digital Infrastructure) to CV Cipta Teknika each just below Rp 200 Jt (combined Rp 778.8 Jt)"
+      ]
+    },
+    {
+      "package_id": "SIRUP-2026-0576",
+      "quarter": "Q4",
+      "agency": "Sekretariat Daerah \u2014 Bagian Umum",
+      "category": "Office Operations & Consumables",
+      "procurement_method": "Pengadaan Langsung",
+      "package_name": "Pengadaan Paket Penunjang Bagian 2",
+      "vendor_name": "PT Gema Makmur",
+      "budget_idr": 198500000.0,
+      "realization_idr": 193800000.0,
+      "contract_date": "2026-10-23",
+      "risk_score": 55,
+      "rules": [
+        "Duplicate",
+        "Split-Purchase"
+      ],
+      "reasons": [
+        "Near-duplicate of SIRUP-2026-0575 (5d apart, amount within 0.93%)",
+        "3 Pengadaan Langsung packages in Q4 (Office Operations & Consumables) to PT Gema Makmur each just below Rp 200 Jt (combined Rp 581.4 Jt)"
+      ]
+    },
+    {
+      "package_id": "SIRUP-2026-0578",
+      "quarter": "Q4",
+      "agency": "Dinas Komunikasi, Informatika & Statistik",
+      "category": "IT & Digital Infrastructure",
+      "procurement_method": "Tender",
+      "package_name": "Pengadaan Sistem Integrasi Terpadu Multi-Tahun",
+      "vendor_name": "CV Mitra Makmur",
+      "budget_idr": 2650000000.0,
+      "realization_idr": 2590000000.0,
+      "contract_date": "2026-10-18",
+      "risk_score": 45,
+      "rules": [
+        "Outlier"
+      ],
+      "reasons": [
+        "Value Rp 2.59 M exceeds IT & Digital Infrastructure IQR upper fence (Rp 500.1 Jt) with Z-score 10.57"
+      ]
+    },
+    {
+      "package_id": "SIRUP-2026-0581",
+      "quarter": "Q4",
+      "agency": "Dinas Pekerjaan Umum & Penataan Ruang",
+      "category": "Road & Civil Construction",
+      "procurement_method": "Tender",
+      "package_name": "Peningkatan Ruas Jalan Strategis Koridor Utama",
+      "vendor_name": "PT Gema Perkasa",
+      "budget_idr": 6800000000.0,
+      "realization_idr": 6620000000.0,
+      "contract_date": "2026-11-20",
+      "risk_score": 35,
+      "rules": [
+        "Outlier"
+      ],
+      "reasons": [
+        "Value Rp 6.62 M exceeds Road & Civil Construction IQR upper fence (Rp 1.86 M) with Z-score 8.84"
+      ]
+    },
+    {
+      "package_id": "SIRUP-2026-0579",
+      "quarter": "Q3",
+      "agency": "Dinas Kesehatan Provinsi",
+      "category": "Medical Supplies & Equipment",
+      "procurement_method": "Tender",
+      "package_name": "Pengadaan Peralatan Diagnostik Rumah Sakit Rujukan",
+      "vendor_name": "UD Pilar Logistik",
+      "budget_idr": 3100000000.0,
+      "realization_idr": 3040000000.0,
+      "contract_date": "2026-09-08",
+      "risk_score": 35,
+      "rules": [
+        "Outlier"
+      ],
+      "reasons": [
+        "Value Rp 3.04 M exceeds Medical Supplies & Equipment IQR upper fence (Rp 903.2 Jt) with Z-score 8.83"
+      ]
+    },
+    {
+      "package_id": "SIRUP-2026-0582",
+      "quarter": "Q2",
+      "agency": "Badan Pengelolaan Keuangan & Aset Daerah",
+      "category": "Consulting & Training Services",
+      "procurement_method": "Penunjukan Langsung",
+      "package_name": "Jasa Konsultansi Transformasi Sistem Keuangan",
+      "vendor_name": "Koperasi Bhakti Konsultan",
+      "budget_idr": 1750000000.0,
+      "realization_idr": 1720000000.0,
+      "contract_date": "2026-05-07",
+      "risk_score": 35,
+      "rules": [
+        "Outlier"
+      ],
+      "reasons": [
+        "Value Rp 1.72 M exceeds Consulting & Training Services IQR upper fence (Rp 428.1 Jt) with Z-score 9.62"
+      ]
+    },
+    {
+      "package_id": "SIRUP-2026-0580",
+      "quarter": "Q4",
+      "agency": "Dinas Perhubungan",
+      "category": "Office Operations & Consumables",
+      "procurement_method": "Penunjukan Langsung",
+      "package_name": "Pengadaan Perlengkapan Administrasi Terpadu",
+      "vendor_name": "CV Utama Logistik",
+      "budget_idr": 920000000.0,
+      "realization_idr": 895000000.0,
+      "contract_date": "2026-11-26",
+      "risk_score": 35,
+      "rules": [
+        "Outlier"
+      ],
+      "reasons": [
+        "Value Rp 895.0 Jt exceeds Office Operations & Consumables IQR upper fence (Rp 208.1 Jt) with Z-score 7.41"
+      ]
+    },
+    {
+      "package_id": "SIRUP-2026-0583",
+      "quarter": "Q4",
+      "agency": "Dinas Koperasi, UKM & Perdagangan",
+      "category": "Office Operations & Consumables",
+      "procurement_method": "Penunjukan Langsung",
+      "package_name": "Pengadaan Paket Logistik & Inventaris Kantor",
+      "vendor_name": "UD Utama Konsultan",
+      "budget_idr": 840000000.0,
+      "realization_idr": 830000000.0,
+      "contract_date": "2026-11-22",
+      "risk_score": 35,
+      "rules": [
+        "Outlier"
+      ],
+      "reasons": [
+        "Value Rp 830.0 Jt exceeds Office Operations & Consumables IQR upper fence (Rp 208.1 Jt) with Z-score 6.80"
+      ]
+    },
+    {
+      "package_id": "SIRUP-2026-0586",
+      "quarter": "Q4",
+      "agency": "Dinas Sosial",
+      "category": "Road & Civil Construction",
+      "procurement_method": "Tender",
+      "package_name": "Addendum Pekerjaan Fisik Lapangan #3",
+      "vendor_name": "UD Bintang Perkasa",
+      "budget_idr": 420000000.0,
+      "realization_idr": 512000000.0,
+      "contract_date": "2026-12-04",
+      "risk_score": 35,
+      "rules": [
+        "Budget Overrun"
+      ],
+      "reasons": [
+        "Realization exceeds ceiling by +21.9% (Rp 512.0 Jt vs Rp 420.0 Jt)"
+      ]
+    },
+    {
+      "package_id": "SIRUP-2026-0585",
+      "quarter": "Q4",
+      "agency": "Dinas Lingkungan Hidup",
+      "category": "Road & Civil Construction",
+      "procurement_method": "Tender",
+      "package_name": "Addendum Pekerjaan Fisik Lapangan #2",
+      "vendor_name": "Koperasi Lestari Konsultan",
+      "budget_idr": 420000000.0,
+      "realization_idr": 497000000.0,
+      "contract_date": "2026-12-03",
+      "risk_score": 35,
+      "rules": [
+        "Budget Overrun"
+      ],
+      "reasons": [
+        "Realization exceeds ceiling by +18.3% (Rp 497.0 Jt vs Rp 420.0 Jt)"
+      ]
+    },
+    {
+      "package_id": "SIRUP-2026-0584",
+      "quarter": "Q4",
+      "agency": "Dinas Pertanian & Ketahanan Pangan",
+      "category": "Road & Civil Construction",
+      "procurement_method": "Tender",
+      "package_name": "Addendum Pekerjaan Fisik Lapangan #1",
+      "vendor_name": "PT Mitra Digital",
+      "budget_idr": 420000000.0,
+      "realization_idr": 482000000.0,
+      "contract_date": "2026-12-02",
+      "risk_score": 35,
+      "rules": [
+        "Budget Overrun"
+      ],
+      "reasons": [
+        "Realization exceeds ceiling by +14.8% (Rp 482.0 Jt vs Rp 420.0 Jt)"
+      ]
+    },
+    {
+      "package_id": "SIRUP-2026-0562",
+      "quarter": "Q4",
+      "agency": "Dinas Koperasi, UKM & Perdagangan",
+      "category": "IT & Digital Infrastructure",
+      "procurement_method": "E-Purchasing",
+      "package_name": "Pengadaan Server & Storage Data Center \u2014 Tahap 2",
+      "vendor_name": "PT Bintang Medika",
+      "budget_idr": 309500000.0,
+      "realization_idr": 304800000.0,
+      "contract_date": "2026-12-12",
+      "risk_score": 35,
+      "rules": [
+        "Duplicate"
+      ],
+      "reasons": [
+        "Exact duplicate of SIRUP-2026-0049 (identical agency, vendor, date, and amount)"
+      ]
+    },
+    {
+      "package_id": "SIRUP-2026-0567",
+      "quarter": "Q4",
+      "agency": "Dinas Pekerjaan Umum & Penataan Ruang",
+      "category": "Office Operations & Consumables",
+      "procurement_method": "Pengadaan Langsung",
+      "package_name": "Pengadaan Paket Penunjang Bagian 1",
+      "vendor_name": "CV Pilar Sejahtera",
+      "budget_idr": 198500000.0,
+      "realization_idr": 192000000.0,
+      "contract_date": "2026-11-04",
+      "risk_score": 35,
+      "rules": [
+        "Split-Purchase"
+      ],
+      "reasons": [
+        "4 Pengadaan Langsung packages in Q4 (Office Operations & Consumables) to CV Pilar Sejahtera each just below Rp 200 Jt (combined Rp 778.8 Jt)"
+      ]
+    },
+    {
+      "package_id": "SIRUP-2026-0571",
+      "quarter": "Q3",
+      "agency": "Dinas Pendidikan & Kebudayaan",
+      "category": "IT & Digital Infrastructure",
+      "procurement_method": "Pengadaan Langsung",
+      "package_name": "Pengadaan Paket Penunjang Bagian 1",
+      "vendor_name": "CV Cipta Teknika",
+      "budget_idr": 198500000.0,
+      "realization_idr": 192000000.0,
+      "contract_date": "2026-08-12",
+      "risk_score": 35,
+      "rules": [
+        "Split-Purchase"
+      ],
+      "reasons": [
+        "4 Pengadaan Langsung packages in Q3 (IT & Digital Infrastructure) to CV Cipta Teknika each just below Rp 200 Jt (combined Rp 778.8 Jt)"
+      ]
+    },
+    {
+      "package_id": "SIRUP-2026-0575",
+      "quarter": "Q4",
+      "agency": "Sekretariat Daerah \u2014 Bagian Umum",
+      "category": "Office Operations & Consumables",
+      "procurement_method": "Pengadaan Langsung",
+      "package_name": "Pengadaan Paket Penunjang Bagian 1",
+      "vendor_name": "PT Gema Makmur",
+      "budget_idr": 198500000.0,
+      "realization_idr": 192000000.0,
+      "contract_date": "2026-10-18",
+      "risk_score": 35,
+      "rules": [
+        "Split-Purchase"
+      ],
+      "reasons": [
+        "3 Pengadaan Langsung packages in Q4 (Office Operations & Consumables) to PT Gema Makmur each just below Rp 200 Jt (combined Rp 581.4 Jt)"
+      ]
+    },
+    {
+      "package_id": "SIRUP-2026-0561",
+      "quarter": "Q3",
+      "agency": "Dinas Pertanian & Ketahanan Pangan",
+      "category": "Office Operations & Consumables",
+      "procurement_method": "E-Purchasing",
+      "package_name": "Pengadaan Perabotan Ruang Rapat \u2014 Tahap 1",
+      "vendor_name": "CV Cakrawala Teknika",
+      "budget_idr": 133700000.0,
+      "realization_idr": 125100000.0,
+      "contract_date": "2026-09-12",
+      "risk_score": 35,
+      "rules": [
+        "Duplicate"
+      ],
+      "reasons": [
+        "Exact duplicate of SIRUP-2026-0013 (identical agency, vendor, date, and amount)"
+      ]
+    },
+    {
+      "package_id": "SIRUP-2026-0563",
+      "quarter": "Q3",
+      "agency": "Dinas Perumahan Rakyat & Kawasan Permukiman",
+      "category": "Consulting & Training Services",
+      "procurement_method": "E-Purchasing",
+      "package_name": "Audit Keamanan Sistem Informasi \u2014 Tahap 2",
+      "vendor_name": "Koperasi Pilar Konsultan",
+      "budget_idr": 63800000.0,
+      "realization_idr": 56300000.0,
+      "contract_date": "2026-09-04",
+      "risk_score": 35,
+      "rules": [
+        "Duplicate"
+      ],
+      "reasons": [
+        "Exact duplicate of SIRUP-2026-0106 (identical agency, vendor, date, and amount)"
+      ]
+    },
+    {
+      "package_id": "SIRUP-2026-0588",
+      "quarter": "Q3",
+      "agency": "Dinas Komunikasi, Informatika & Statistik",
+      "category": "Office Operations & Consumables",
+      "procurement_method": "Pengadaan Langsung",
+      "package_name": "Paket Administrasi Belum Lengkap #2",
+      "vendor_name": "CV Data Parsial",
+      "budget_idr": 95000000.0,
+      "realization_idr": 88000000.0,
+      "contract_date": "(Missing)",
+      "risk_score": 30,
+      "rules": [
+        "Data Quality"
+      ],
+      "reasons": [
+        "Missing mandatory field(s): contract_date"
+      ]
+    },
+    {
+      "package_id": "SIRUP-2026-0565",
+      "quarter": "Q3",
+      "agency": "Sekretariat Daerah \u2014 Bagian Umum",
+      "category": "IT & Digital Infrastructure",
+      "procurement_method": "E-Purchasing",
+      "package_name": "Pemeliharaan Infrastruktur Cloud & Backup \u2014 Tahap 1 (Revisi)",
+      "vendor_name": "Koperasi Maju Teknika",
+      "budget_idr": 289400000.0,
+      "realization_idr": 285300000,
+      "contract_date": "2026-09-14",
+      "risk_score": 20,
+      "rules": [
+        "Duplicate"
+      ],
+      "reasons": [
+        "Near-duplicate of SIRUP-2026-0211 (3d apart, amount within 0.39%)"
+      ]
+    },
+    {
+      "package_id": "SIRUP-2026-0564",
+      "quarter": "Q2",
+      "agency": "Dinas Pekerjaan Umum & Penataan Ruang",
+      "category": "Consulting & Training Services",
+      "procurement_method": "Pengadaan Langsung",
+      "package_name": "Bimbingan Teknis Manajemen Risiko & Audit \u2014 Tahap 2 (Revisi)",
+      "vendor_name": "CV Nusantara Logistik",
+      "budget_idr": 112200000.0,
+      "realization_idr": 96700000,
+      "contract_date": "2026-05-03",
+      "risk_score": 20,
+      "rules": [
+        "Duplicate"
+      ],
+      "reasons": [
+        "Near-duplicate of SIRUP-2026-0141 (3d apart, amount within 0.41%)"
+      ]
+    },
+    {
+      "package_id": "SIRUP-2026-0587",
+      "quarter": "Q3",
+      "agency": "Dinas Pendidikan & Kebudayaan",
+      "category": "Office Operations & Consumables",
+      "procurement_method": "Pengadaan Langsung",
+      "package_name": "Paket Administrasi Belum Lengkap #1",
+      "vendor_name": "(Missing)",
+      "budget_idr": 95000000.0,
+      "realization_idr": 88000000.0,
+      "contract_date": "2026-08-19",
+      "risk_score": 20,
+      "rules": [
+        "Data Quality"
+      ],
+      "reasons": [
+        "Missing mandatory field(s): vendor_name"
+      ]
+    },
+    {
+      "package_id": "SIRUP-2026-0589",
+      "quarter": "Q3",
+      "agency": "Dinas Perhubungan",
+      "category": "Office Operations & Consumables",
+      "procurement_method": "Pengadaan Langsung",
+      "package_name": "Paket Administrasi Belum Lengkap #3",
+      "vendor_name": "(Missing)",
+      "budget_idr": 95000000.0,
+      "realization_idr": 88000000.0,
+      "contract_date": "2026-08-19",
+      "risk_score": 20,
+      "rules": [
+        "Data Quality"
+      ],
+      "reasons": [
+        "Missing mandatory field(s): vendor_name"
+      ]
+    },
+    {
+      "package_id": "SIRUP-2026-0590",
+      "quarter": "Q3",
+      "agency": "Dinas Pertanian & Ketahanan Pangan",
+      "category": "Office Operations & Consumables",
+      "procurement_method": "Pengadaan Langsung",
+      "package_name": "Paket Administrasi Belum Lengkap #4",
+      "vendor_name": "CV Data Parsial",
+      "budget_idr": 95000000.0,
+      "realization_idr": 88000000.0,
+      "contract_date": "(Missing)",
+      "risk_score": 20,
+      "rules": [
+        "Data Quality"
+      ],
+      "reasons": [
+        "Missing mandatory field(s): contract_date"
+      ]
+    },
+    {
+      "package_id": "SIRUP-2026-0566",
+      "quarter": "Q2",
+      "agency": "Dinas Pertanian & Ketahanan Pangan",
+      "category": "Consulting & Training Services",
+      "procurement_method": "Pengadaan Langsung",
+      "package_name": "Audit Keamanan Sistem Informasi \u2014 Tahap 2 (Revisi)",
+      "vendor_name": "PT Bintang Medika",
+      "budget_idr": 71100000.0,
+      "realization_idr": 64400000,
+      "contract_date": "2026-05-13",
+      "risk_score": 20,
+      "rules": [
+        "Duplicate"
+      ],
+      "reasons": [
+        "Near-duplicate of SIRUP-2026-0316 (3d apart, amount within 0.47%)"
+      ]
+    }
+  ],
+  "scatter_points": [
+    {
+      "id": "SIRUP-2026-0001",
+      "name": "Pengadaan ATK & Perlengkapan Administrasi \u2014 Tahap 3",
+      "agency": "Badan Pengelolaan Keuangan & Aset Daerah",
+      "category": "Office Operations & Consumables",
+      "method": "E-Purchasing",
+      "budget_m": 136.5,
+      "realization_m": 131.0,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0004",
+      "name": "Pengadaan Bahan Habis Pakai Laboratorium \u2014 Tahap 1",
+      "agency": "Dinas Perhubungan",
+      "category": "Medical Supplies & Equipment",
+      "method": "Tender",
+      "budget_m": 580.2,
+      "realization_m": 485.6,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0007",
+      "name": "Pengembangan Sistem Informasi Layanan Publik \u2014 Tahap 1",
+      "agency": "Dinas Kesehatan Provinsi",
+      "category": "IT & Digital Infrastructure",
+      "method": "E-Purchasing",
+      "budget_m": 76.4,
+      "realization_m": 70.2,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0010",
+      "name": "Kalibrasi & Pemeliharaan Alat Medis \u2014 Tahap 3",
+      "agency": "Dinas Perhubungan",
+      "category": "Medical Supplies & Equipment",
+      "method": "Tender",
+      "budget_m": 693.3,
+      "realization_m": 665.5,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0013",
+      "name": "Pengadaan Perabotan Ruang Rapat \u2014 Tahap 1",
+      "agency": "Dinas Pertanian & Ketahanan Pangan",
+      "category": "Office Operations & Consumables",
+      "method": "E-Purchasing",
+      "budget_m": 133.7,
+      "realization_m": 125.1,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0016",
+      "name": "Kajian Evaluasi Kinerja Layanan Publik \u2014 Tahap 1",
+      "agency": "Dinas Pertanian & Ketahanan Pangan",
+      "category": "Consulting & Training Services",
+      "method": "Penunjukan Langsung",
+      "budget_m": 231.0,
+      "realization_m": 189.9,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0019",
+      "name": "Jasa Kebersihan & Pengamanan Gedung \u2014 Tahap 2",
+      "agency": "Dinas Komunikasi, Informatika & Statistik",
+      "category": "Office Operations & Consumables",
+      "method": "E-Purchasing",
+      "budget_m": 150.1,
+      "realization_m": 148.0,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0022",
+      "name": "Jasa Konsultansi Perencanaan Teknis \u2014 Tahap 1",
+      "agency": "Dinas Koperasi, UKM & Perdagangan",
+      "category": "Consulting & Training Services",
+      "method": "Pengadaan Langsung",
+      "budget_m": 96.9,
+      "realization_m": 86.1,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0025",
+      "name": "Lisensi Software Keamanan Jaringan \u2014 Tahap 2",
+      "agency": "Sekretariat Daerah \u2014 Bagian Umum",
+      "category": "IT & Digital Infrastructure",
+      "method": "Tender",
+      "budget_m": 225.6,
+      "realization_m": 191.5,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0028",
+      "name": "Pembangunan Sarana Sanitasi & Air Bersih \u2014 Tahap 3",
+      "agency": "Badan Pengelolaan Keuangan & Aset Daerah",
+      "category": "Road & Civil Construction",
+      "method": "Tender",
+      "budget_m": 1215.4,
+      "realization_m": 1191.8,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0031",
+      "name": "Jasa Kebersihan & Pengamanan Gedung \u2014 Tahap 1",
+      "agency": "Dinas Lingkungan Hidup",
+      "category": "Office Operations & Consumables",
+      "method": "E-Purchasing",
+      "budget_m": 86.8,
+      "realization_m": 79.8,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0034",
+      "name": "Pengadaan Alat Kesehatan Puskesmas \u2014 Tahap 3",
+      "agency": "Dinas Koperasi, UKM & Perdagangan",
+      "category": "Medical Supplies & Equipment",
+      "method": "Tender",
+      "budget_m": 571.0,
+      "realization_m": 517.7,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0037",
+      "name": "Kalibrasi & Pemeliharaan Alat Medis \u2014 Tahap 1",
+      "agency": "Dinas Kesehatan Provinsi",
+      "category": "Medical Supplies & Equipment",
+      "method": "Tender",
+      "budget_m": 579.1,
+      "realization_m": 555.0,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0040",
+      "name": "Lisensi Software Keamanan Jaringan \u2014 Tahap 3",
+      "agency": "Dinas Perhubungan",
+      "category": "IT & Digital Infrastructure",
+      "method": "Penunjukan Langsung",
+      "budget_m": 291.0,
+      "realization_m": 289.0,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0043",
+      "name": "Pemeliharaan Kendaraan Operasional Dinas \u2014 Tahap 1",
+      "agency": "Dinas Perhubungan",
+      "category": "Office Operations & Consumables",
+      "method": "E-Purchasing",
+      "budget_m": 106.4,
+      "realization_m": 102.4,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0046",
+      "name": "Pengadaan Perangkat Kerja & Workstation \u2014 Tahap 1",
+      "agency": "Dinas Perumahan Rakyat & Kawasan Permukiman",
+      "category": "IT & Digital Infrastructure",
+      "method": "Pengadaan Langsung",
+      "budget_m": 115.2,
+      "realization_m": 104.7,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0049",
+      "name": "Pengadaan Server & Storage Data Center \u2014 Tahap 2",
+      "agency": "Dinas Koperasi, UKM & Perdagangan",
+      "category": "IT & Digital Infrastructure",
+      "method": "E-Purchasing",
+      "budget_m": 309.5,
+      "realization_m": 304.8,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0052",
+      "name": "Rehabilitasi Jalan Lingkungan & Drainase \u2014 Tahap 2",
+      "agency": "Dinas Pendidikan & Kebudayaan",
+      "category": "Road & Civil Construction",
+      "method": "E-Purchasing",
+      "budget_m": 189.6,
+      "realization_m": 158.6,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0055",
+      "name": "Pengadaan Obat Esensial Daerah \u2014 Tahap 3",
+      "agency": "Sekretariat Daerah \u2014 Bagian Umum",
+      "category": "Medical Supplies & Equipment",
+      "method": "Tender",
+      "budget_m": 468.2,
+      "realization_m": 391.4,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0058",
+      "name": "Lisensi Software Keamanan Jaringan \u2014 Tahap 3",
+      "agency": "Dinas Sosial",
+      "category": "IT & Digital Infrastructure",
+      "method": "Pengadaan Langsung",
+      "budget_m": 119.6,
+      "realization_m": 105.6,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0061",
+      "name": "Pengadaan Perabotan Ruang Rapat \u2014 Tahap 3",
+      "agency": "Dinas Koperasi, UKM & Perdagangan",
+      "category": "Office Operations & Consumables",
+      "method": "Pengadaan Langsung",
+      "budget_m": 28.1,
+      "realization_m": 27.5,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0064",
+      "name": "Pengadaan Obat Esensial Daerah \u2014 Tahap 1",
+      "agency": "Dinas Komunikasi, Informatika & Statistik",
+      "category": "Medical Supplies & Equipment",
+      "method": "E-Purchasing",
+      "budget_m": 392.9,
+      "realization_m": 363.1,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0067",
+      "name": "Jasa Konsultansi Perencanaan Teknis \u2014 Tahap 3",
+      "agency": "Badan Pengelolaan Keuangan & Aset Daerah",
+      "category": "Consulting & Training Services",
+      "method": "Pengadaan Langsung",
+      "budget_m": 155.8,
+      "realization_m": 133.7,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0070",
+      "name": "Pengembangan Sistem Informasi Layanan Publik \u2014 Tahap 3",
+      "agency": "Dinas Sosial",
+      "category": "IT & Digital Infrastructure",
+      "method": "Tender",
+      "budget_m": 201.4,
+      "realization_m": 198.6,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0073",
+      "name": "Renovasi Gedung Pelayanan Terpadu \u2014 Tahap 1",
+      "agency": "Dinas Perumahan Rakyat & Kawasan Permukiman",
+      "category": "Road & Civil Construction",
+      "method": "Tender",
+      "budget_m": 867.9,
+      "realization_m": 746.4,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0076",
+      "name": "Pemeliharaan Berkala Jembatan Penghubung \u2014 Tahap 2",
+      "agency": "Dinas Pertanian & Ketahanan Pangan",
+      "category": "Road & Civil Construction",
+      "method": "E-Purchasing",
+      "budget_m": 1285.6,
+      "realization_m": 1087.7,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0079",
+      "name": "Bimbingan Teknis Manajemen Risiko & Audit \u2014 Tahap 2",
+      "agency": "Dinas Perumahan Rakyat & Kawasan Permukiman",
+      "category": "Consulting & Training Services",
+      "method": "E-Purchasing",
+      "budget_m": 254.1,
+      "realization_m": 208.8,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0082",
+      "name": "Pengadaan Perangkat Kerja & Workstation \u2014 Tahap 3",
+      "agency": "Dinas Lingkungan Hidup",
+      "category": "IT & Digital Infrastructure",
+      "method": "Pengadaan Langsung",
+      "budget_m": 85.7,
+      "realization_m": 73.7,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0085",
+      "name": "Pengadaan Bahan Habis Pakai Laboratorium \u2014 Tahap 1",
+      "agency": "Sekretariat Daerah \u2014 Bagian Umum",
+      "category": "Medical Supplies & Equipment",
+      "method": "E-Purchasing",
+      "budget_m": 227.1,
+      "realization_m": 191.3,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0088",
+      "name": "Pengadaan Perabotan Ruang Rapat \u2014 Tahap 3",
+      "agency": "Dinas Pendidikan & Kebudayaan",
+      "category": "Office Operations & Consumables",
+      "method": "Pengadaan Langsung",
+      "budget_m": 33.3,
+      "realization_m": 29.1,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0091",
+      "name": "Pengadaan Bahan Habis Pakai Laboratorium \u2014 Tahap 3",
+      "agency": "Dinas Lingkungan Hidup",
+      "category": "Medical Supplies & Equipment",
+      "method": "Tender",
+      "budget_m": 454.1,
+      "realization_m": 400.7,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0094",
+      "name": "Kalibrasi & Pemeliharaan Alat Medis \u2014 Tahap 1",
+      "agency": "Dinas Lingkungan Hidup",
+      "category": "Medical Supplies & Equipment",
+      "method": "Pengadaan Langsung",
+      "budget_m": 141.9,
+      "realization_m": 118.0,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0097",
+      "name": "Pengadaan Perangkat Kerja & Workstation \u2014 Tahap 2",
+      "agency": "Dinas Pendidikan & Kebudayaan",
+      "category": "IT & Digital Infrastructure",
+      "method": "E-Purchasing",
+      "budget_m": 338.6,
+      "realization_m": 281.4,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0100",
+      "name": "Pembangunan Sarana Sanitasi & Air Bersih \u2014 Tahap 1",
+      "agency": "Dinas Kesehatan Provinsi",
+      "category": "Road & Civil Construction",
+      "method": "Tender",
+      "budget_m": 701.3,
+      "realization_m": 652.8,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0103",
+      "name": "Audit Keamanan Sistem Informasi \u2014 Tahap 1",
+      "agency": "Sekretariat Daerah \u2014 Bagian Umum",
+      "category": "Consulting & Training Services",
+      "method": "E-Purchasing",
+      "budget_m": 153.0,
+      "realization_m": 139.3,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0106",
+      "name": "Audit Keamanan Sistem Informasi \u2014 Tahap 2",
+      "agency": "Dinas Perumahan Rakyat & Kawasan Permukiman",
+      "category": "Consulting & Training Services",
+      "method": "E-Purchasing",
+      "budget_m": 63.8,
+      "realization_m": 56.3,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0109",
+      "name": "Pengadaan Server & Storage Data Center \u2014 Tahap 1",
+      "agency": "Dinas Komunikasi, Informatika & Statistik",
+      "category": "IT & Digital Infrastructure",
+      "method": "E-Purchasing",
+      "budget_m": 104.1,
+      "realization_m": 98.3,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0112",
+      "name": "Jasa Kebersihan & Pengamanan Gedung \u2014 Tahap 1",
+      "agency": "Dinas Pertanian & Ketahanan Pangan",
+      "category": "Office Operations & Consumables",
+      "method": "E-Purchasing",
+      "budget_m": 83.1,
+      "realization_m": 70.3,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0115",
+      "name": "Pengadaan Alat Kesehatan Puskesmas \u2014 Tahap 1",
+      "agency": "Dinas Pertanian & Ketahanan Pangan",
+      "category": "Medical Supplies & Equipment",
+      "method": "E-Purchasing",
+      "budget_m": 203.7,
+      "realization_m": 180.8,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0118",
+      "name": "Pengadaan Alat Kesehatan Puskesmas \u2014 Tahap 2",
+      "agency": "Dinas Komunikasi, Informatika & Statistik",
+      "category": "Medical Supplies & Equipment",
+      "method": "E-Purchasing",
+      "budget_m": 240.9,
+      "realization_m": 224.8,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0121",
+      "name": "Lisensi Software Keamanan Jaringan \u2014 Tahap 2",
+      "agency": "Dinas Lingkungan Hidup",
+      "category": "IT & Digital Infrastructure",
+      "method": "E-Purchasing",
+      "budget_m": 86.4,
+      "realization_m": 85.5,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0124",
+      "name": "Pemeliharaan Kendaraan Operasional Dinas \u2014 Tahap 3",
+      "agency": "Dinas Sosial",
+      "category": "Office Operations & Consumables",
+      "method": "Pengadaan Langsung",
+      "budget_m": 129.4,
+      "realization_m": 111.1,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0127",
+      "name": "Pemeliharaan Infrastruktur Cloud & Backup \u2014 Tahap 1",
+      "agency": "Dinas Sosial",
+      "category": "IT & Digital Infrastructure",
+      "method": "E-Purchasing",
+      "budget_m": 203.3,
+      "realization_m": 197.6,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0130",
+      "name": "Pengadaan Bahan Habis Pakai Laboratorium \u2014 Tahap 2",
+      "agency": "Sekretariat Daerah \u2014 Bagian Umum",
+      "category": "Medical Supplies & Equipment",
+      "method": "E-Purchasing",
+      "budget_m": 560.6,
+      "realization_m": 487.8,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0133",
+      "name": "Pengadaan Bahan Habis Pakai Laboratorium \u2014 Tahap 1",
+      "agency": "Dinas Komunikasi, Informatika & Statistik",
+      "category": "Medical Supplies & Equipment",
+      "method": "Tender",
+      "budget_m": 374.4,
+      "realization_m": 321.5,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0136",
+      "name": "Bimbingan Teknis Manajemen Risiko & Audit \u2014 Tahap 1",
+      "agency": "Sekretariat Daerah \u2014 Bagian Umum",
+      "category": "Consulting & Training Services",
+      "method": "Tender",
+      "budget_m": 306.6,
+      "realization_m": 294.9,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0139",
+      "name": "Pengadaan ATK & Perlengkapan Administrasi \u2014 Tahap 3",
+      "agency": "Dinas Perumahan Rakyat & Kawasan Permukiman",
+      "category": "Office Operations & Consumables",
+      "method": "E-Purchasing",
+      "budget_m": 103.3,
+      "realization_m": 86.0,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0142",
+      "name": "Audit Keamanan Sistem Informasi \u2014 Tahap 2",
+      "agency": "Dinas Pekerjaan Umum & Penataan Ruang",
+      "category": "Consulting & Training Services",
+      "method": "E-Purchasing",
+      "budget_m": 240.4,
+      "realization_m": 226.3,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0145",
+      "name": "Pengadaan Perabotan Ruang Rapat \u2014 Tahap 1",
+      "agency": "Dinas Sosial",
+      "category": "Office Operations & Consumables",
+      "method": "E-Purchasing",
+      "budget_m": 72.2,
+      "realization_m": 63.6,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0148",
+      "name": "Renovasi Gedung Pelayanan Terpadu \u2014 Tahap 1",
+      "agency": "Sekretariat Daerah \u2014 Bagian Umum",
+      "category": "Road & Civil Construction",
+      "method": "Tender",
+      "budget_m": 1246.5,
+      "realization_m": 1238.1,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0151",
+      "name": "Pengadaan Perangkat Kerja & Workstation \u2014 Tahap 2",
+      "agency": "Dinas Komunikasi, Informatika & Statistik",
+      "category": "IT & Digital Infrastructure",
+      "method": "Pengadaan Langsung",
+      "budget_m": 184.0,
+      "realization_m": 177.9,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0154",
+      "name": "Pembangunan Sarana Sanitasi & Air Bersih \u2014 Tahap 1",
+      "agency": "Badan Pengelolaan Keuangan & Aset Daerah",
+      "category": "Road & Civil Construction",
+      "method": "Tender",
+      "budget_m": 981.8,
+      "realization_m": 809.7,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0157",
+      "name": "Pemeliharaan Berkala Jembatan Penghubung \u2014 Tahap 2",
+      "agency": "Dinas Kesehatan Provinsi",
+      "category": "Road & Civil Construction",
+      "method": "Tender",
+      "budget_m": 1279.8,
+      "realization_m": 1135.5,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0160",
+      "name": "Pemeliharaan Berkala Jembatan Penghubung \u2014 Tahap 3",
+      "agency": "Dinas Pekerjaan Umum & Penataan Ruang",
+      "category": "Road & Civil Construction",
+      "method": "Tender",
+      "budget_m": 693.8,
+      "realization_m": 661.4,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0163",
+      "name": "Pengadaan ATK & Perlengkapan Administrasi \u2014 Tahap 3",
+      "agency": "Dinas Kesehatan Provinsi",
+      "category": "Office Operations & Consumables",
+      "method": "E-Purchasing",
+      "budget_m": 42.4,
+      "realization_m": 40.4,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0166",
+      "name": "Lisensi Software Keamanan Jaringan \u2014 Tahap 1",
+      "agency": "Dinas Pendidikan & Kebudayaan",
+      "category": "IT & Digital Infrastructure",
+      "method": "Pengadaan Langsung",
+      "budget_m": 163.8,
+      "realization_m": 138.9,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0169",
+      "name": "Pemeliharaan Berkala Jembatan Penghubung \u2014 Tahap 1",
+      "agency": "Sekretariat Daerah \u2014 Bagian Umum",
+      "category": "Road & Civil Construction",
+      "method": "E-Purchasing",
+      "budget_m": 1071.4,
+      "realization_m": 1029.0,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0172",
+      "name": "Renovasi Gedung Pelayanan Terpadu \u2014 Tahap 2",
+      "agency": "Dinas Koperasi, UKM & Perdagangan",
+      "category": "Road & Civil Construction",
+      "method": "Tender",
+      "budget_m": 504.0,
+      "realization_m": 469.1,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0175",
+      "name": "Audit Keamanan Sistem Informasi \u2014 Tahap 3",
+      "agency": "Dinas Komunikasi, Informatika & Statistik",
+      "category": "Consulting & Training Services",
+      "method": "Tender",
+      "budget_m": 216.4,
+      "realization_m": 192.2,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0178",
+      "name": "Pemeliharaan Kendaraan Operasional Dinas \u2014 Tahap 2",
+      "agency": "Dinas Koperasi, UKM & Perdagangan",
+      "category": "Office Operations & Consumables",
+      "method": "Pengadaan Langsung",
+      "budget_m": 95.5,
+      "realization_m": 94.1,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0181",
+      "name": "Pemeliharaan Infrastruktur Cloud & Backup \u2014 Tahap 3",
+      "agency": "Dinas Kesehatan Provinsi",
+      "category": "IT & Digital Infrastructure",
+      "method": "Tender",
+      "budget_m": 245.5,
+      "realization_m": 222.8,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0184",
+      "name": "Rehabilitasi Jalan Lingkungan & Drainase \u2014 Tahap 2",
+      "agency": "Dinas Perhubungan",
+      "category": "Road & Civil Construction",
+      "method": "E-Purchasing",
+      "budget_m": 1165.8,
+      "realization_m": 1011.7,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0187",
+      "name": "Pengadaan Bahan Habis Pakai Laboratorium \u2014 Tahap 1",
+      "agency": "Dinas Pendidikan & Kebudayaan",
+      "category": "Medical Supplies & Equipment",
+      "method": "E-Purchasing",
+      "budget_m": 420.3,
+      "realization_m": 388.2,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0190",
+      "name": "Lisensi Software Keamanan Jaringan \u2014 Tahap 3",
+      "agency": "Dinas Pertanian & Ketahanan Pangan",
+      "category": "IT & Digital Infrastructure",
+      "method": "E-Purchasing",
+      "budget_m": 296.0,
+      "realization_m": 274.8,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0193",
+      "name": "Pengadaan Server & Storage Data Center \u2014 Tahap 2",
+      "agency": "Dinas Pertanian & Ketahanan Pangan",
+      "category": "IT & Digital Infrastructure",
+      "method": "Pengadaan Langsung",
+      "budget_m": 170.6,
+      "realization_m": 168.3,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0196",
+      "name": "Pemeliharaan Infrastruktur Cloud & Backup \u2014 Tahap 3",
+      "agency": "Dinas Pekerjaan Umum & Penataan Ruang",
+      "category": "IT & Digital Infrastructure",
+      "method": "Tender",
+      "budget_m": 324.1,
+      "realization_m": 316.6,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0199",
+      "name": "Pemeliharaan Berkala Jembatan Penghubung \u2014 Tahap 1",
+      "agency": "Sekretariat Daerah \u2014 Bagian Umum",
+      "category": "Road & Civil Construction",
+      "method": "E-Purchasing",
+      "budget_m": 243.1,
+      "realization_m": 206.6,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0202",
+      "name": "Kalibrasi & Pemeliharaan Alat Medis \u2014 Tahap 1",
+      "agency": "Dinas Lingkungan Hidup",
+      "category": "Medical Supplies & Equipment",
+      "method": "Tender",
+      "budget_m": 251.9,
+      "realization_m": 219.9,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0205",
+      "name": "Pengadaan Obat Esensial Daerah \u2014 Tahap 1",
+      "agency": "Dinas Perhubungan",
+      "category": "Medical Supplies & Equipment",
+      "method": "E-Purchasing",
+      "budget_m": 218.5,
+      "realization_m": 198.1,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0208",
+      "name": "Audit Keamanan Sistem Informasi \u2014 Tahap 3",
+      "agency": "Dinas Komunikasi, Informatika & Statistik",
+      "category": "Consulting & Training Services",
+      "method": "E-Purchasing",
+      "budget_m": 207.4,
+      "realization_m": 189.6,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0211",
+      "name": "Pemeliharaan Infrastruktur Cloud & Backup \u2014 Tahap 1",
+      "agency": "Sekretariat Daerah \u2014 Bagian Umum",
+      "category": "IT & Digital Infrastructure",
+      "method": "E-Purchasing",
+      "budget_m": 289.4,
+      "realization_m": 284.2,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0214",
+      "name": "Audit Keamanan Sistem Informasi \u2014 Tahap 3",
+      "agency": "Dinas Koperasi, UKM & Perdagangan",
+      "category": "Consulting & Training Services",
+      "method": "Pengadaan Langsung",
+      "budget_m": 76.5,
+      "realization_m": 69.2,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0217",
+      "name": "Pengadaan Perabotan Ruang Rapat \u2014 Tahap 1",
+      "agency": "Sekretariat Daerah \u2014 Bagian Umum",
+      "category": "Office Operations & Consumables",
+      "method": "Pengadaan Langsung",
+      "budget_m": 100.7,
+      "realization_m": 95.3,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0220",
+      "name": "Pengadaan Obat Esensial Daerah \u2014 Tahap 2",
+      "agency": "Dinas Pekerjaan Umum & Penataan Ruang",
+      "category": "Medical Supplies & Equipment",
+      "method": "Pengadaan Langsung",
+      "budget_m": 100.0,
+      "realization_m": 91.3,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0223",
+      "name": "Pengembangan Sistem Informasi Layanan Publik \u2014 Tahap 1",
+      "agency": "Dinas Perhubungan",
+      "category": "IT & Digital Infrastructure",
+      "method": "Pengadaan Langsung",
+      "budget_m": 152.0,
+      "realization_m": 127.8,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0226",
+      "name": "Pengadaan ATK & Perlengkapan Administrasi \u2014 Tahap 1",
+      "agency": "Badan Pengelolaan Keuangan & Aset Daerah",
+      "category": "Office Operations & Consumables",
+      "method": "Pengadaan Langsung",
+      "budget_m": 49.3,
+      "realization_m": 44.3,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0229",
+      "name": "Kalibrasi & Pemeliharaan Alat Medis \u2014 Tahap 2",
+      "agency": "Dinas Kesehatan Provinsi",
+      "category": "Medical Supplies & Equipment",
+      "method": "E-Purchasing",
+      "budget_m": 260.8,
+      "realization_m": 248.2,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0232",
+      "name": "Pengadaan Bahan Habis Pakai Laboratorium \u2014 Tahap 2",
+      "agency": "Dinas Lingkungan Hidup",
+      "category": "Medical Supplies & Equipment",
+      "method": "E-Purchasing",
+      "budget_m": 655.2,
+      "realization_m": 622.9,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0235",
+      "name": "Pemeliharaan Kendaraan Operasional Dinas \u2014 Tahap 2",
+      "agency": "Dinas Kesehatan Provinsi",
+      "category": "Office Operations & Consumables",
+      "method": "Pengadaan Langsung",
+      "budget_m": 159.8,
+      "realization_m": 143.6,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0238",
+      "name": "Pengadaan ATK & Perlengkapan Administrasi \u2014 Tahap 3",
+      "agency": "Sekretariat Daerah \u2014 Bagian Umum",
+      "category": "Office Operations & Consumables",
+      "method": "Pengadaan Langsung",
+      "budget_m": 42.8,
+      "realization_m": 41.2,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0241",
+      "name": "Renovasi Gedung Pelayanan Terpadu \u2014 Tahap 1",
+      "agency": "Dinas Sosial",
+      "category": "Road & Civil Construction",
+      "method": "Tender",
+      "budget_m": 983.0,
+      "realization_m": 924.8,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0244",
+      "name": "Bimbingan Teknis Manajemen Risiko & Audit \u2014 Tahap 2",
+      "agency": "Dinas Pertanian & Ketahanan Pangan",
+      "category": "Consulting & Training Services",
+      "method": "Pengadaan Langsung",
+      "budget_m": 183.0,
+      "realization_m": 172.2,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0247",
+      "name": "Pengadaan Server & Storage Data Center \u2014 Tahap 2",
+      "agency": "Dinas Perhubungan",
+      "category": "IT & Digital Infrastructure",
+      "method": "E-Purchasing",
+      "budget_m": 277.4,
+      "realization_m": 232.4,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0250",
+      "name": "Jasa Konsultansi Perencanaan Teknis \u2014 Tahap 3",
+      "agency": "Dinas Pekerjaan Umum & Penataan Ruang",
+      "category": "Consulting & Training Services",
+      "method": "Tender",
+      "budget_m": 303.1,
+      "realization_m": 287.8,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0253",
+      "name": "Audit Keamanan Sistem Informasi \u2014 Tahap 3",
+      "agency": "Dinas Perhubungan",
+      "category": "Consulting & Training Services",
+      "method": "E-Purchasing",
+      "budget_m": 122.6,
+      "realization_m": 109.8,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0256",
+      "name": "Pengadaan Alat Kesehatan Puskesmas \u2014 Tahap 2",
+      "agency": "Sekretariat Daerah \u2014 Bagian Umum",
+      "category": "Medical Supplies & Equipment",
+      "method": "Tender",
+      "budget_m": 714.4,
+      "realization_m": 647.4,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0259",
+      "name": "Rehabilitasi Jalan Lingkungan & Drainase \u2014 Tahap 2",
+      "agency": "Dinas Sosial",
+      "category": "Road & Civil Construction",
+      "method": "E-Purchasing",
+      "budget_m": 574.5,
+      "realization_m": 538.2,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0262",
+      "name": "Kalibrasi & Pemeliharaan Alat Medis \u2014 Tahap 3",
+      "agency": "Dinas Koperasi, UKM & Perdagangan",
+      "category": "Medical Supplies & Equipment",
+      "method": "E-Purchasing",
+      "budget_m": 286.5,
+      "realization_m": 283.9,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0265",
+      "name": "Pengadaan ATK & Perlengkapan Administrasi \u2014 Tahap 2",
+      "agency": "Dinas Lingkungan Hidup",
+      "category": "Office Operations & Consumables",
+      "method": "Pengadaan Langsung",
+      "budget_m": 108.1,
+      "realization_m": 97.8,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0268",
+      "name": "Pemeliharaan Infrastruktur Cloud & Backup \u2014 Tahap 2",
+      "agency": "Dinas Perhubungan",
+      "category": "IT & Digital Infrastructure",
+      "method": "Tender",
+      "budget_m": 261.0,
+      "realization_m": 247.9,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0271",
+      "name": "Pembangunan Sarana Sanitasi & Air Bersih \u2014 Tahap 1",
+      "agency": "Dinas Lingkungan Hidup",
+      "category": "Road & Civil Construction",
+      "method": "Tender",
+      "budget_m": 1058.8,
+      "realization_m": 1030.6,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0274",
+      "name": "Pengadaan Perangkat Kerja & Workstation \u2014 Tahap 3",
+      "agency": "Dinas Perumahan Rakyat & Kawasan Permukiman",
+      "category": "IT & Digital Infrastructure",
+      "method": "Pengadaan Langsung",
+      "budget_m": 54.1,
+      "realization_m": 49.6,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0277",
+      "name": "Pengembangan Sistem Informasi Layanan Publik \u2014 Tahap 1",
+      "agency": "Dinas Sosial",
+      "category": "IT & Digital Infrastructure",
+      "method": "E-Purchasing",
+      "budget_m": 141.1,
+      "realization_m": 129.4,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0280",
+      "name": "Rehabilitasi Jalan Lingkungan & Drainase \u2014 Tahap 1",
+      "agency": "Dinas Sosial",
+      "category": "Road & Civil Construction",
+      "method": "Tender",
+      "budget_m": 627.1,
+      "realization_m": 534.2,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0283",
+      "name": "Pengadaan Perabotan Ruang Rapat \u2014 Tahap 1",
+      "agency": "Dinas Pertanian & Ketahanan Pangan",
+      "category": "Office Operations & Consumables",
+      "method": "E-Purchasing",
+      "budget_m": 42.7,
+      "realization_m": 36.8,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0286",
+      "name": "Lisensi Software Keamanan Jaringan \u2014 Tahap 1",
+      "agency": "Dinas Pekerjaan Umum & Penataan Ruang",
+      "category": "IT & Digital Infrastructure",
+      "method": "E-Purchasing",
+      "budget_m": 106.3,
+      "realization_m": 98.8,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0289",
+      "name": "Renovasi Gedung Pelayanan Terpadu \u2014 Tahap 2",
+      "agency": "Dinas Lingkungan Hidup",
+      "category": "Road & Civil Construction",
+      "method": "Tender",
+      "budget_m": 1068.0,
+      "realization_m": 922.5,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0292",
+      "name": "Pengadaan Alat Kesehatan Puskesmas \u2014 Tahap 1",
+      "agency": "Dinas Pendidikan & Kebudayaan",
+      "category": "Medical Supplies & Equipment",
+      "method": "Tender",
+      "budget_m": 697.8,
+      "realization_m": 592.9,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0295",
+      "name": "Kajian Evaluasi Kinerja Layanan Publik \u2014 Tahap 1",
+      "agency": "Dinas Lingkungan Hidup",
+      "category": "Consulting & Training Services",
+      "method": "Pengadaan Langsung",
+      "budget_m": 73.7,
+      "realization_m": 71.5,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0298",
+      "name": "Pengadaan Server & Storage Data Center \u2014 Tahap 2",
+      "agency": "Dinas Pendidikan & Kebudayaan",
+      "category": "IT & Digital Infrastructure",
+      "method": "E-Purchasing",
+      "budget_m": 229.4,
+      "realization_m": 199.5,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0301",
+      "name": "Pengadaan Server & Storage Data Center \u2014 Tahap 2",
+      "agency": "Dinas Pekerjaan Umum & Penataan Ruang",
+      "category": "IT & Digital Infrastructure",
+      "method": "Tender",
+      "budget_m": 205.4,
+      "realization_m": 177.8,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0304",
+      "name": "Lisensi Software Keamanan Jaringan \u2014 Tahap 2",
+      "agency": "Dinas Perhubungan",
+      "category": "IT & Digital Infrastructure",
+      "method": "Pengadaan Langsung",
+      "budget_m": 55.9,
+      "realization_m": 50.3,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0307",
+      "name": "Pengembangan Sistem Informasi Layanan Publik \u2014 Tahap 3",
+      "agency": "Sekretariat Daerah \u2014 Bagian Umum",
+      "category": "IT & Digital Infrastructure",
+      "method": "E-Purchasing",
+      "budget_m": 117.2,
+      "realization_m": 108.5,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0310",
+      "name": "Jasa Konsultansi Perencanaan Teknis \u2014 Tahap 1",
+      "agency": "Dinas Kesehatan Provinsi",
+      "category": "Consulting & Training Services",
+      "method": "E-Purchasing",
+      "budget_m": 239.4,
+      "realization_m": 226.5,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0313",
+      "name": "Pengadaan Alat Kesehatan Puskesmas \u2014 Tahap 2",
+      "agency": "Dinas Perumahan Rakyat & Kawasan Permukiman",
+      "category": "Medical Supplies & Equipment",
+      "method": "E-Purchasing",
+      "budget_m": 441.9,
+      "realization_m": 395.1,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0316",
+      "name": "Audit Keamanan Sistem Informasi \u2014 Tahap 2",
+      "agency": "Dinas Pertanian & Ketahanan Pangan",
+      "category": "Consulting & Training Services",
+      "method": "Pengadaan Langsung",
+      "budget_m": 71.1,
+      "realization_m": 64.1,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0319",
+      "name": "Pengadaan Obat Esensial Daerah \u2014 Tahap 3",
+      "agency": "Dinas Pekerjaan Umum & Penataan Ruang",
+      "category": "Medical Supplies & Equipment",
+      "method": "Tender",
+      "budget_m": 554.8,
+      "realization_m": 537.6,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0322",
+      "name": "Pengembangan Sistem Informasi Layanan Publik \u2014 Tahap 3",
+      "agency": "Dinas Lingkungan Hidup",
+      "category": "IT & Digital Infrastructure",
+      "method": "Pengadaan Langsung",
+      "budget_m": 93.4,
+      "realization_m": 82.0,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0325",
+      "name": "Pembangunan Sarana Sanitasi & Air Bersih \u2014 Tahap 3",
+      "agency": "Dinas Pekerjaan Umum & Penataan Ruang",
+      "category": "Road & Civil Construction",
+      "method": "Tender",
+      "budget_m": 708.0,
+      "realization_m": 688.4,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0328",
+      "name": "Pembangunan Sarana Sanitasi & Air Bersih \u2014 Tahap 1",
+      "agency": "Dinas Koperasi, UKM & Perdagangan",
+      "category": "Road & Civil Construction",
+      "method": "Tender",
+      "budget_m": 948.1,
+      "realization_m": 874.3,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0331",
+      "name": "Pengadaan Obat Esensial Daerah \u2014 Tahap 1",
+      "agency": "Dinas Kesehatan Provinsi",
+      "category": "Medical Supplies & Equipment",
+      "method": "E-Purchasing",
+      "budget_m": 230.0,
+      "realization_m": 222.0,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0334",
+      "name": "Pembangunan Sarana Sanitasi & Air Bersih \u2014 Tahap 3",
+      "agency": "Dinas Kesehatan Provinsi",
+      "category": "Road & Civil Construction",
+      "method": "E-Purchasing",
+      "budget_m": 907.0,
+      "realization_m": 858.7,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0337",
+      "name": "Pengadaan Perangkat Kerja & Workstation \u2014 Tahap 1",
+      "agency": "Dinas Lingkungan Hidup",
+      "category": "IT & Digital Infrastructure",
+      "method": "E-Purchasing",
+      "budget_m": 260.5,
+      "realization_m": 229.7,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0340",
+      "name": "Pengadaan Perangkat Kerja & Workstation \u2014 Tahap 2",
+      "agency": "Dinas Perumahan Rakyat & Kawasan Permukiman",
+      "category": "IT & Digital Infrastructure",
+      "method": "Tender",
+      "budget_m": 301.7,
+      "realization_m": 261.2,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0343",
+      "name": "Bimbingan Teknis Manajemen Risiko & Audit \u2014 Tahap 1",
+      "agency": "Dinas Lingkungan Hidup",
+      "category": "Consulting & Training Services",
+      "method": "Pengadaan Langsung",
+      "budget_m": 195.8,
+      "realization_m": 170.0,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0346",
+      "name": "Pengembangan Sistem Informasi Layanan Publik \u2014 Tahap 2",
+      "agency": "Dinas Pendidikan & Kebudayaan",
+      "category": "IT & Digital Infrastructure",
+      "method": "Tender",
+      "budget_m": 223.6,
+      "realization_m": 221.1,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0349",
+      "name": "Pemeliharaan Kendaraan Operasional Dinas \u2014 Tahap 3",
+      "agency": "Dinas Perhubungan",
+      "category": "Office Operations & Consumables",
+      "method": "Pengadaan Langsung",
+      "budget_m": 85.1,
+      "realization_m": 80.8,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0352",
+      "name": "Jasa Kebersihan & Pengamanan Gedung \u2014 Tahap 2",
+      "agency": "Dinas Perumahan Rakyat & Kawasan Permukiman",
+      "category": "Office Operations & Consumables",
+      "method": "Pengadaan Langsung",
+      "budget_m": 98.2,
+      "realization_m": 83.9,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0355",
+      "name": "Pemeliharaan Kendaraan Operasional Dinas \u2014 Tahap 1",
+      "agency": "Dinas Pertanian & Ketahanan Pangan",
+      "category": "Office Operations & Consumables",
+      "method": "E-Purchasing",
+      "budget_m": 138.4,
+      "realization_m": 136.8,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0358",
+      "name": "Audit Keamanan Sistem Informasi \u2014 Tahap 3",
+      "agency": "Dinas Perumahan Rakyat & Kawasan Permukiman",
+      "category": "Consulting & Training Services",
+      "method": "E-Purchasing",
+      "budget_m": 223.2,
+      "realization_m": 199.4,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0361",
+      "name": "Lisensi Software Keamanan Jaringan \u2014 Tahap 1",
+      "agency": "Dinas Perumahan Rakyat & Kawasan Permukiman",
+      "category": "IT & Digital Infrastructure",
+      "method": "Tender",
+      "budget_m": 212.5,
+      "realization_m": 175.7,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0364",
+      "name": "Pengembangan Sistem Informasi Layanan Publik \u2014 Tahap 2",
+      "agency": "Dinas Pekerjaan Umum & Penataan Ruang",
+      "category": "IT & Digital Infrastructure",
+      "method": "E-Purchasing",
+      "budget_m": 67.0,
+      "realization_m": 60.2,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0367",
+      "name": "Pengadaan Alat Kesehatan Puskesmas \u2014 Tahap 1",
+      "agency": "Dinas Lingkungan Hidup",
+      "category": "Medical Supplies & Equipment",
+      "method": "Tender",
+      "budget_m": 528.7,
+      "realization_m": 490.0,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0370",
+      "name": "Pemeliharaan Berkala Jembatan Penghubung \u2014 Tahap 1",
+      "agency": "Sekretariat Daerah \u2014 Bagian Umum",
+      "category": "Road & Civil Construction",
+      "method": "E-Purchasing",
+      "budget_m": 1354.3,
+      "realization_m": 1174.6,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0373",
+      "name": "Pengadaan Bahan Habis Pakai Laboratorium \u2014 Tahap 3",
+      "agency": "Dinas Pertanian & Ketahanan Pangan",
+      "category": "Medical Supplies & Equipment",
+      "method": "Penunjukan Langsung",
+      "budget_m": 200.2,
+      "realization_m": 188.9,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0376",
+      "name": "Pengembangan Sistem Informasi Layanan Publik \u2014 Tahap 2",
+      "agency": "Dinas Koperasi, UKM & Perdagangan",
+      "category": "IT & Digital Infrastructure",
+      "method": "E-Purchasing",
+      "budget_m": 300.8,
+      "realization_m": 263.7,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0379",
+      "name": "Kalibrasi & Pemeliharaan Alat Medis \u2014 Tahap 1",
+      "agency": "Dinas Kesehatan Provinsi",
+      "category": "Medical Supplies & Equipment",
+      "method": "Tender",
+      "budget_m": 537.2,
+      "realization_m": 528.5,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0382",
+      "name": "Renovasi Gedung Pelayanan Terpadu \u2014 Tahap 3",
+      "agency": "Dinas Pertanian & Ketahanan Pangan",
+      "category": "Road & Civil Construction",
+      "method": "E-Purchasing",
+      "budget_m": 287.5,
+      "realization_m": 260.7,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0385",
+      "name": "Pengadaan Obat Esensial Daerah \u2014 Tahap 1",
+      "agency": "Dinas Perhubungan",
+      "category": "Medical Supplies & Equipment",
+      "method": "E-Purchasing",
+      "budget_m": 424.9,
+      "realization_m": 380.8,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0388",
+      "name": "Jasa Konsultansi Perencanaan Teknis \u2014 Tahap 2",
+      "agency": "Dinas Kesehatan Provinsi",
+      "category": "Consulting & Training Services",
+      "method": "Pengadaan Langsung",
+      "budget_m": 86.2,
+      "realization_m": 83.2,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0391",
+      "name": "Lisensi Software Keamanan Jaringan \u2014 Tahap 2",
+      "agency": "Dinas Lingkungan Hidup",
+      "category": "IT & Digital Infrastructure",
+      "method": "Pengadaan Langsung",
+      "budget_m": 98.3,
+      "realization_m": 89.2,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0394",
+      "name": "Pemeliharaan Berkala Jembatan Penghubung \u2014 Tahap 3",
+      "agency": "Dinas Kesehatan Provinsi",
+      "category": "Road & Civil Construction",
+      "method": "Tender",
+      "budget_m": 1180.8,
+      "realization_m": 1040.4,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0397",
+      "name": "Pengadaan Obat Esensial Daerah \u2014 Tahap 3",
+      "agency": "Dinas Sosial",
+      "category": "Medical Supplies & Equipment",
+      "method": "Tender",
+      "budget_m": 502.5,
+      "realization_m": 413.3,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0400",
+      "name": "Kalibrasi & Pemeliharaan Alat Medis \u2014 Tahap 3",
+      "agency": "Sekretariat Daerah \u2014 Bagian Umum",
+      "category": "Medical Supplies & Equipment",
+      "method": "Pengadaan Langsung",
+      "budget_m": 198.1,
+      "realization_m": 172.8,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0403",
+      "name": "Kajian Evaluasi Kinerja Layanan Publik \u2014 Tahap 1",
+      "agency": "Dinas Pertanian & Ketahanan Pangan",
+      "category": "Consulting & Training Services",
+      "method": "Pengadaan Langsung",
+      "budget_m": 66.2,
+      "realization_m": 60.5,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0406",
+      "name": "Kajian Evaluasi Kinerja Layanan Publik \u2014 Tahap 3",
+      "agency": "Dinas Komunikasi, Informatika & Statistik",
+      "category": "Consulting & Training Services",
+      "method": "E-Purchasing",
+      "budget_m": 182.9,
+      "realization_m": 162.2,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0409",
+      "name": "Pengadaan Bahan Habis Pakai Laboratorium \u2014 Tahap 2",
+      "agency": "Dinas Perumahan Rakyat & Kawasan Permukiman",
+      "category": "Medical Supplies & Equipment",
+      "method": "Tender",
+      "budget_m": 328.0,
+      "realization_m": 283.5,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0412",
+      "name": "Kajian Evaluasi Kinerja Layanan Publik \u2014 Tahap 1",
+      "agency": "Badan Pengelolaan Keuangan & Aset Daerah",
+      "category": "Consulting & Training Services",
+      "method": "E-Purchasing",
+      "budget_m": 289.7,
+      "realization_m": 253.8,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0415",
+      "name": "Bimbingan Teknis Manajemen Risiko & Audit \u2014 Tahap 3",
+      "agency": "Dinas Pendidikan & Kebudayaan",
+      "category": "Consulting & Training Services",
+      "method": "E-Purchasing",
+      "budget_m": 68.9,
+      "realization_m": 64.8,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0418",
+      "name": "Pengadaan Perangkat Kerja & Workstation \u2014 Tahap 1",
+      "agency": "Dinas Pekerjaan Umum & Penataan Ruang",
+      "category": "IT & Digital Infrastructure",
+      "method": "E-Purchasing",
+      "budget_m": 311.3,
+      "realization_m": 303.6,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0421",
+      "name": "Kajian Evaluasi Kinerja Layanan Publik \u2014 Tahap 2",
+      "agency": "Dinas Perhubungan",
+      "category": "Consulting & Training Services",
+      "method": "Pengadaan Langsung",
+      "budget_m": 115.8,
+      "realization_m": 96.7,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0424",
+      "name": "Pemeliharaan Kendaraan Operasional Dinas \u2014 Tahap 2",
+      "agency": "Dinas Komunikasi, Informatika & Statistik",
+      "category": "Office Operations & Consumables",
+      "method": "E-Purchasing",
+      "budget_m": 143.0,
+      "realization_m": 130.8,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0427",
+      "name": "Jasa Kebersihan & Pengamanan Gedung \u2014 Tahap 2",
+      "agency": "Badan Pengelolaan Keuangan & Aset Daerah",
+      "category": "Office Operations & Consumables",
+      "method": "Pengadaan Langsung",
+      "budget_m": 75.2,
+      "realization_m": 62.2,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0430",
+      "name": "Pengadaan Alat Kesehatan Puskesmas \u2014 Tahap 1",
+      "agency": "Dinas Pekerjaan Umum & Penataan Ruang",
+      "category": "Medical Supplies & Equipment",
+      "method": "E-Purchasing",
+      "budget_m": 399.4,
+      "realization_m": 332.7,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0433",
+      "name": "Pemeliharaan Kendaraan Operasional Dinas \u2014 Tahap 3",
+      "agency": "Dinas Komunikasi, Informatika & Statistik",
+      "category": "Office Operations & Consumables",
+      "method": "E-Purchasing",
+      "budget_m": 113.0,
+      "realization_m": 107.4,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0436",
+      "name": "Pengembangan Sistem Informasi Layanan Publik \u2014 Tahap 3",
+      "agency": "Dinas Sosial",
+      "category": "IT & Digital Infrastructure",
+      "method": "Tender",
+      "budget_m": 246.6,
+      "realization_m": 213.1,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0439",
+      "name": "Kajian Evaluasi Kinerja Layanan Publik \u2014 Tahap 1",
+      "agency": "Sekretariat Daerah \u2014 Bagian Umum",
+      "category": "Consulting & Training Services",
+      "method": "E-Purchasing",
+      "budget_m": 232.3,
+      "realization_m": 212.4,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0442",
+      "name": "Audit Keamanan Sistem Informasi \u2014 Tahap 2",
+      "agency": "Dinas Pendidikan & Kebudayaan",
+      "category": "Consulting & Training Services",
+      "method": "E-Purchasing",
+      "budget_m": 233.7,
+      "realization_m": 209.8,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0445",
+      "name": "Bimbingan Teknis Manajemen Risiko & Audit \u2014 Tahap 3",
+      "agency": "Dinas Pekerjaan Umum & Penataan Ruang",
+      "category": "Consulting & Training Services",
+      "method": "E-Purchasing",
+      "budget_m": 247.6,
+      "realization_m": 246.3,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0448",
+      "name": "Lisensi Software Keamanan Jaringan \u2014 Tahap 2",
+      "agency": "Dinas Perumahan Rakyat & Kawasan Permukiman",
+      "category": "IT & Digital Infrastructure",
+      "method": "Tender",
+      "budget_m": 244.1,
+      "realization_m": 208.9,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0451",
+      "name": "Jasa Kebersihan & Pengamanan Gedung \u2014 Tahap 1",
+      "agency": "Dinas Kesehatan Provinsi",
+      "category": "Office Operations & Consumables",
+      "method": "Pengadaan Langsung",
+      "budget_m": 51.9,
+      "realization_m": 50.6,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0454",
+      "name": "Pengadaan ATK & Perlengkapan Administrasi \u2014 Tahap 1",
+      "agency": "Dinas Kesehatan Provinsi",
+      "category": "Office Operations & Consumables",
+      "method": "E-Purchasing",
+      "budget_m": 52.2,
+      "realization_m": 42.9,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0457",
+      "name": "Audit Keamanan Sistem Informasi \u2014 Tahap 2",
+      "agency": "Dinas Perhubungan",
+      "category": "Consulting & Training Services",
+      "method": "E-Purchasing",
+      "budget_m": 256.3,
+      "realization_m": 216.0,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0460",
+      "name": "Bimbingan Teknis Manajemen Risiko & Audit \u2014 Tahap 1",
+      "agency": "Dinas Sosial",
+      "category": "Consulting & Training Services",
+      "method": "Pengadaan Langsung",
+      "budget_m": 140.9,
+      "realization_m": 119.7,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0463",
+      "name": "Renovasi Gedung Pelayanan Terpadu \u2014 Tahap 3",
+      "agency": "Dinas Koperasi, UKM & Perdagangan",
+      "category": "Road & Civil Construction",
+      "method": "Tender",
+      "budget_m": 527.0,
+      "realization_m": 512.1,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0466",
+      "name": "Pengadaan Bahan Habis Pakai Laboratorium \u2014 Tahap 3",
+      "agency": "Dinas Lingkungan Hidup",
+      "category": "Medical Supplies & Equipment",
+      "method": "Pengadaan Langsung",
+      "budget_m": 97.4,
+      "realization_m": 89.4,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0469",
+      "name": "Pengadaan Bahan Habis Pakai Laboratorium \u2014 Tahap 1",
+      "agency": "Dinas Komunikasi, Informatika & Statistik",
+      "category": "Medical Supplies & Equipment",
+      "method": "E-Purchasing",
+      "budget_m": 334.2,
+      "realization_m": 299.7,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0472",
+      "name": "Pengadaan Obat Esensial Daerah \u2014 Tahap 2",
+      "agency": "Sekretariat Daerah \u2014 Bagian Umum",
+      "category": "Medical Supplies & Equipment",
+      "method": "Tender",
+      "budget_m": 567.1,
+      "realization_m": 487.3,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0475",
+      "name": "Pengadaan Server & Storage Data Center \u2014 Tahap 1",
+      "agency": "Dinas Koperasi, UKM & Perdagangan",
+      "category": "IT & Digital Infrastructure",
+      "method": "E-Purchasing",
+      "budget_m": 163.4,
+      "realization_m": 146.7,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0478",
+      "name": "Pemeliharaan Infrastruktur Cloud & Backup \u2014 Tahap 2",
+      "agency": "Dinas Perhubungan",
+      "category": "IT & Digital Infrastructure",
+      "method": "E-Purchasing",
+      "budget_m": 226.6,
+      "realization_m": 198.4,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0481",
+      "name": "Audit Keamanan Sistem Informasi \u2014 Tahap 3",
+      "agency": "Dinas Lingkungan Hidup",
+      "category": "Consulting & Training Services",
+      "method": "Tender",
+      "budget_m": 263.2,
+      "realization_m": 221.6,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0484",
+      "name": "Pemeliharaan Berkala Jembatan Penghubung \u2014 Tahap 3",
+      "agency": "Dinas Kesehatan Provinsi",
+      "category": "Road & Civil Construction",
+      "method": "E-Purchasing",
+      "budget_m": 954.8,
+      "realization_m": 813.6,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0487",
+      "name": "Bimbingan Teknis Manajemen Risiko & Audit \u2014 Tahap 2",
+      "agency": "Dinas Pertanian & Ketahanan Pangan",
+      "category": "Consulting & Training Services",
+      "method": "E-Purchasing",
+      "budget_m": 289.4,
+      "realization_m": 275.3,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0490",
+      "name": "Pengadaan Server & Storage Data Center \u2014 Tahap 3",
+      "agency": "Dinas Lingkungan Hidup",
+      "category": "IT & Digital Infrastructure",
+      "method": "Penunjukan Langsung",
+      "budget_m": 365.3,
+      "realization_m": 351.8,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0493",
+      "name": "Kalibrasi & Pemeliharaan Alat Medis \u2014 Tahap 3",
+      "agency": "Dinas Koperasi, UKM & Perdagangan",
+      "category": "Medical Supplies & Equipment",
+      "method": "E-Purchasing",
+      "budget_m": 679.4,
+      "realization_m": 593.2,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0496",
+      "name": "Renovasi Gedung Pelayanan Terpadu \u2014 Tahap 3",
+      "agency": "Dinas Perumahan Rakyat & Kawasan Permukiman",
+      "category": "Road & Civil Construction",
+      "method": "Tender",
+      "budget_m": 1067.4,
+      "realization_m": 897.1,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0499",
+      "name": "Jasa Kebersihan & Pengamanan Gedung \u2014 Tahap 3",
+      "agency": "Dinas Pertanian & Ketahanan Pangan",
+      "category": "Office Operations & Consumables",
+      "method": "E-Purchasing",
+      "budget_m": 135.4,
+      "realization_m": 131.3,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0502",
+      "name": "Kalibrasi & Pemeliharaan Alat Medis \u2014 Tahap 2",
+      "agency": "Dinas Koperasi, UKM & Perdagangan",
+      "category": "Medical Supplies & Equipment",
+      "method": "Tender",
+      "budget_m": 517.6,
+      "realization_m": 431.8,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0505",
+      "name": "Pengadaan ATK & Perlengkapan Administrasi \u2014 Tahap 2",
+      "agency": "Dinas Koperasi, UKM & Perdagangan",
+      "category": "Office Operations & Consumables",
+      "method": "Pengadaan Langsung",
+      "budget_m": 31.3,
+      "realization_m": 28.4,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0508",
+      "name": "Lisensi Software Keamanan Jaringan \u2014 Tahap 2",
+      "agency": "Sekretariat Daerah \u2014 Bagian Umum",
+      "category": "IT & Digital Infrastructure",
+      "method": "E-Purchasing",
+      "budget_m": 227.6,
+      "realization_m": 226.2,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0511",
+      "name": "Kalibrasi & Pemeliharaan Alat Medis \u2014 Tahap 2",
+      "agency": "Dinas Komunikasi, Informatika & Statistik",
+      "category": "Medical Supplies & Equipment",
+      "method": "Tender",
+      "budget_m": 325.6,
+      "realization_m": 298.9,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0514",
+      "name": "Pemeliharaan Infrastruktur Cloud & Backup \u2014 Tahap 3",
+      "agency": "Dinas Kesehatan Provinsi",
+      "category": "IT & Digital Infrastructure",
+      "method": "Tender",
+      "budget_m": 308.4,
+      "realization_m": 285.2,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0517",
+      "name": "Pengadaan Perangkat Kerja & Workstation \u2014 Tahap 3",
+      "agency": "Dinas Perhubungan",
+      "category": "IT & Digital Infrastructure",
+      "method": "E-Purchasing",
+      "budget_m": 370.6,
+      "realization_m": 304.8,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0520",
+      "name": "Pengadaan Perabotan Ruang Rapat \u2014 Tahap 1",
+      "agency": "Dinas Pertanian & Ketahanan Pangan",
+      "category": "Office Operations & Consumables",
+      "method": "E-Purchasing",
+      "budget_m": 58.5,
+      "realization_m": 51.6,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0523",
+      "name": "Pengadaan Perangkat Kerja & Workstation \u2014 Tahap 3",
+      "agency": "Dinas Pendidikan & Kebudayaan",
+      "category": "IT & Digital Infrastructure",
+      "method": "Tender",
+      "budget_m": 355.3,
+      "realization_m": 349.8,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0526",
+      "name": "Rehabilitasi Jalan Lingkungan & Drainase \u2014 Tahap 1",
+      "agency": "Dinas Pekerjaan Umum & Penataan Ruang",
+      "category": "Road & Civil Construction",
+      "method": "E-Purchasing",
+      "budget_m": 361.4,
+      "realization_m": 339.0,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0529",
+      "name": "Lisensi Software Keamanan Jaringan \u2014 Tahap 3",
+      "agency": "Dinas Perumahan Rakyat & Kawasan Permukiman",
+      "category": "IT & Digital Infrastructure",
+      "method": "Pengadaan Langsung",
+      "budget_m": 89.5,
+      "realization_m": 84.0,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0532",
+      "name": "Pengadaan Server & Storage Data Center \u2014 Tahap 3",
+      "agency": "Dinas Kesehatan Provinsi",
+      "category": "IT & Digital Infrastructure",
+      "method": "Pengadaan Langsung",
+      "budget_m": 51.4,
+      "realization_m": 45.9,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0535",
+      "name": "Pengadaan Obat Esensial Daerah \u2014 Tahap 2",
+      "agency": "Sekretariat Daerah \u2014 Bagian Umum",
+      "category": "Medical Supplies & Equipment",
+      "method": "E-Purchasing",
+      "budget_m": 692.6,
+      "realization_m": 638.3,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0538",
+      "name": "Pemeliharaan Kendaraan Operasional Dinas \u2014 Tahap 2",
+      "agency": "Dinas Koperasi, UKM & Perdagangan",
+      "category": "Office Operations & Consumables",
+      "method": "E-Purchasing",
+      "budget_m": 84.1,
+      "realization_m": 80.1,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0541",
+      "name": "Audit Keamanan Sistem Informasi \u2014 Tahap 1",
+      "agency": "Dinas Sosial",
+      "category": "Consulting & Training Services",
+      "method": "Pengadaan Langsung",
+      "budget_m": 189.1,
+      "realization_m": 187.4,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0544",
+      "name": "Pemeliharaan Kendaraan Operasional Dinas \u2014 Tahap 1",
+      "agency": "Sekretariat Daerah \u2014 Bagian Umum",
+      "category": "Office Operations & Consumables",
+      "method": "Pengadaan Langsung",
+      "budget_m": 84.5,
+      "realization_m": 74.5,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0547",
+      "name": "Pengadaan Perabotan Ruang Rapat \u2014 Tahap 2",
+      "agency": "Dinas Komunikasi, Informatika & Statistik",
+      "category": "Office Operations & Consumables",
+      "method": "Pengadaan Langsung",
+      "budget_m": 123.8,
+      "realization_m": 105.5,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0550",
+      "name": "Pemeliharaan Infrastruktur Cloud & Backup \u2014 Tahap 3",
+      "agency": "Dinas Perhubungan",
+      "category": "IT & Digital Infrastructure",
+      "method": "E-Purchasing",
+      "budget_m": 351.2,
+      "realization_m": 318.3,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0553",
+      "name": "Pengembangan Sistem Informasi Layanan Publik \u2014 Tahap 3",
+      "agency": "Dinas Pertanian & Ketahanan Pangan",
+      "category": "IT & Digital Infrastructure",
+      "method": "Tender",
+      "budget_m": 293.9,
+      "realization_m": 259.8,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0556",
+      "name": "Pengadaan Obat Esensial Daerah \u2014 Tahap 2",
+      "agency": "Dinas Pekerjaan Umum & Penataan Ruang",
+      "category": "Medical Supplies & Equipment",
+      "method": "Tender",
+      "budget_m": 454.1,
+      "realization_m": 424.1,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0559",
+      "name": "Jasa Kebersihan & Pengamanan Gedung \u2014 Tahap 1",
+      "agency": "Dinas Perhubungan",
+      "category": "Office Operations & Consumables",
+      "method": "E-Purchasing",
+      "budget_m": 85.6,
+      "realization_m": 82.5,
+      "flagged": false,
+      "primary_rule": "Normal"
+    },
+    {
+      "id": "SIRUP-2026-0561",
+      "name": "Pengadaan Perabotan Ruang Rapat \u2014 Tahap 1",
+      "agency": "Dinas Pertanian & Ketahanan Pangan",
+      "category": "Office Operations & Consumables",
+      "method": "E-Purchasing",
+      "budget_m": 133.7,
+      "realization_m": 125.1,
+      "flagged": true,
+      "primary_rule": "Duplicate"
+    },
+    {
+      "id": "SIRUP-2026-0562",
+      "name": "Pengadaan Server & Storage Data Center \u2014 Tahap 2",
+      "agency": "Dinas Koperasi, UKM & Perdagangan",
+      "category": "IT & Digital Infrastructure",
+      "method": "E-Purchasing",
+      "budget_m": 309.5,
+      "realization_m": 304.8,
+      "flagged": true,
+      "primary_rule": "Duplicate"
+    },
+    {
+      "id": "SIRUP-2026-0563",
+      "name": "Audit Keamanan Sistem Informasi \u2014 Tahap 2",
+      "agency": "Dinas Perumahan Rakyat & Kawasan Permukiman",
+      "category": "Consulting & Training Services",
+      "method": "E-Purchasing",
+      "budget_m": 63.8,
+      "realization_m": 56.3,
+      "flagged": true,
+      "primary_rule": "Duplicate"
+    },
+    {
+      "id": "SIRUP-2026-0564",
+      "name": "Bimbingan Teknis Manajemen Risiko & Audit \u2014 Tahap 2 (Revisi)",
+      "agency": "Dinas Pekerjaan Umum & Penataan Ruang",
+      "category": "Consulting & Training Services",
+      "method": "Pengadaan Langsung",
+      "budget_m": 112.2,
+      "realization_m": 96.7,
+      "flagged": true,
+      "primary_rule": "Duplicate"
+    },
+    {
+      "id": "SIRUP-2026-0565",
+      "name": "Pemeliharaan Infrastruktur Cloud & Backup \u2014 Tahap 1 (Revisi)",
+      "agency": "Sekretariat Daerah \u2014 Bagian Umum",
+      "category": "IT & Digital Infrastructure",
+      "method": "E-Purchasing",
+      "budget_m": 289.4,
+      "realization_m": 285.3,
+      "flagged": true,
+      "primary_rule": "Duplicate"
+    },
+    {
+      "id": "SIRUP-2026-0566",
+      "name": "Audit Keamanan Sistem Informasi \u2014 Tahap 2 (Revisi)",
+      "agency": "Dinas Pertanian & Ketahanan Pangan",
+      "category": "Consulting & Training Services",
+      "method": "Pengadaan Langsung",
+      "budget_m": 71.1,
+      "realization_m": 64.4,
+      "flagged": true,
+      "primary_rule": "Duplicate"
+    },
+    {
+      "id": "SIRUP-2026-0567",
+      "name": "Pengadaan Paket Penunjang Bagian 1",
+      "agency": "Dinas Pekerjaan Umum & Penataan Ruang",
+      "category": "Office Operations & Consumables",
+      "method": "Pengadaan Langsung",
+      "budget_m": 198.5,
+      "realization_m": 192.0,
+      "flagged": true,
+      "primary_rule": "Split-Purchase"
+    },
+    {
+      "id": "SIRUP-2026-0568",
+      "name": "Pengadaan Paket Penunjang Bagian 2",
+      "agency": "Dinas Pekerjaan Umum & Penataan Ruang",
+      "category": "Office Operations & Consumables",
+      "method": "Pengadaan Langsung",
+      "budget_m": 198.5,
+      "realization_m": 193.8,
+      "flagged": true,
+      "primary_rule": "Duplicate"
+    },
+    {
+      "id": "SIRUP-2026-0569",
+      "name": "Pengadaan Paket Penunjang Bagian 3",
+      "agency": "Dinas Pekerjaan Umum & Penataan Ruang",
+      "category": "Office Operations & Consumables",
+      "method": "Pengadaan Langsung",
+      "budget_m": 198.5,
+      "realization_m": 195.6,
+      "flagged": true,
+      "primary_rule": "Duplicate"
+    },
+    {
+      "id": "SIRUP-2026-0570",
+      "name": "Pengadaan Paket Penunjang Bagian 4",
+      "agency": "Dinas Pekerjaan Umum & Penataan Ruang",
+      "category": "Office Operations & Consumables",
+      "method": "Pengadaan Langsung",
+      "budget_m": 198.5,
+      "realization_m": 197.4,
+      "flagged": true,
+      "primary_rule": "Duplicate"
+    },
+    {
+      "id": "SIRUP-2026-0571",
+      "name": "Pengadaan Paket Penunjang Bagian 1",
+      "agency": "Dinas Pendidikan & Kebudayaan",
+      "category": "IT & Digital Infrastructure",
+      "method": "Pengadaan Langsung",
+      "budget_m": 198.5,
+      "realization_m": 192.0,
+      "flagged": true,
+      "primary_rule": "Split-Purchase"
+    },
+    {
+      "id": "SIRUP-2026-0572",
+      "name": "Pengadaan Paket Penunjang Bagian 2",
+      "agency": "Dinas Pendidikan & Kebudayaan",
+      "category": "IT & Digital Infrastructure",
+      "method": "Pengadaan Langsung",
+      "budget_m": 198.5,
+      "realization_m": 193.8,
+      "flagged": true,
+      "primary_rule": "Duplicate"
+    },
+    {
+      "id": "SIRUP-2026-0573",
+      "name": "Pengadaan Paket Penunjang Bagian 3",
+      "agency": "Dinas Pendidikan & Kebudayaan",
+      "category": "IT & Digital Infrastructure",
+      "method": "Pengadaan Langsung",
+      "budget_m": 198.5,
+      "realization_m": 195.6,
+      "flagged": true,
+      "primary_rule": "Duplicate"
+    },
+    {
+      "id": "SIRUP-2026-0574",
+      "name": "Pengadaan Paket Penunjang Bagian 4",
+      "agency": "Dinas Pendidikan & Kebudayaan",
+      "category": "IT & Digital Infrastructure",
+      "method": "Pengadaan Langsung",
+      "budget_m": 198.5,
+      "realization_m": 197.4,
+      "flagged": true,
+      "primary_rule": "Duplicate"
+    },
+    {
+      "id": "SIRUP-2026-0575",
+      "name": "Pengadaan Paket Penunjang Bagian 1",
+      "agency": "Sekretariat Daerah \u2014 Bagian Umum",
+      "category": "Office Operations & Consumables",
+      "method": "Pengadaan Langsung",
+      "budget_m": 198.5,
+      "realization_m": 192.0,
+      "flagged": true,
+      "primary_rule": "Split-Purchase"
+    },
+    {
+      "id": "SIRUP-2026-0576",
+      "name": "Pengadaan Paket Penunjang Bagian 2",
+      "agency": "Sekretariat Daerah \u2014 Bagian Umum",
+      "category": "Office Operations & Consumables",
+      "method": "Pengadaan Langsung",
+      "budget_m": 198.5,
+      "realization_m": 193.8,
+      "flagged": true,
+      "primary_rule": "Duplicate"
+    },
+    {
+      "id": "SIRUP-2026-0577",
+      "name": "Pengadaan Paket Penunjang Bagian 3",
+      "agency": "Sekretariat Daerah \u2014 Bagian Umum",
+      "category": "Office Operations & Consumables",
+      "method": "Pengadaan Langsung",
+      "budget_m": 198.5,
+      "realization_m": 195.6,
+      "flagged": true,
+      "primary_rule": "Duplicate"
+    },
+    {
+      "id": "SIRUP-2026-0578",
+      "name": "Pengadaan Sistem Integrasi Terpadu Multi-Tahun",
+      "agency": "Dinas Komunikasi, Informatika & Statistik",
+      "category": "IT & Digital Infrastructure",
+      "method": "Tender",
+      "budget_m": 2650.0,
+      "realization_m": 2590.0,
+      "flagged": true,
+      "primary_rule": "Outlier"
+    },
+    {
+      "id": "SIRUP-2026-0579",
+      "name": "Pengadaan Peralatan Diagnostik Rumah Sakit Rujukan",
+      "agency": "Dinas Kesehatan Provinsi",
+      "category": "Medical Supplies & Equipment",
+      "method": "Tender",
+      "budget_m": 3100.0,
+      "realization_m": 3040.0,
+      "flagged": true,
+      "primary_rule": "Outlier"
+    },
+    {
+      "id": "SIRUP-2026-0580",
+      "name": "Pengadaan Perlengkapan Administrasi Terpadu",
+      "agency": "Dinas Perhubungan",
+      "category": "Office Operations & Consumables",
+      "method": "Penunjukan Langsung",
+      "budget_m": 920.0,
+      "realization_m": 895.0,
+      "flagged": true,
+      "primary_rule": "Outlier"
+    },
+    {
+      "id": "SIRUP-2026-0581",
+      "name": "Peningkatan Ruas Jalan Strategis Koridor Utama",
+      "agency": "Dinas Pekerjaan Umum & Penataan Ruang",
+      "category": "Road & Civil Construction",
+      "method": "Tender",
+      "budget_m": 6800.0,
+      "realization_m": 6620.0,
+      "flagged": true,
+      "primary_rule": "Outlier"
+    },
+    {
+      "id": "SIRUP-2026-0582",
+      "name": "Jasa Konsultansi Transformasi Sistem Keuangan",
+      "agency": "Badan Pengelolaan Keuangan & Aset Daerah",
+      "category": "Consulting & Training Services",
+      "method": "Penunjukan Langsung",
+      "budget_m": 1750.0,
+      "realization_m": 1720.0,
+      "flagged": true,
+      "primary_rule": "Outlier"
+    },
+    {
+      "id": "SIRUP-2026-0583",
+      "name": "Pengadaan Paket Logistik & Inventaris Kantor",
+      "agency": "Dinas Koperasi, UKM & Perdagangan",
+      "category": "Office Operations & Consumables",
+      "method": "Penunjukan Langsung",
+      "budget_m": 840.0,
+      "realization_m": 830.0,
+      "flagged": true,
+      "primary_rule": "Outlier"
+    },
+    {
+      "id": "SIRUP-2026-0584",
+      "name": "Addendum Pekerjaan Fisik Lapangan #1",
+      "agency": "Dinas Pertanian & Ketahanan Pangan",
+      "category": "Road & Civil Construction",
+      "method": "Tender",
+      "budget_m": 420.0,
+      "realization_m": 482.0,
+      "flagged": true,
+      "primary_rule": "Budget Overrun"
+    },
+    {
+      "id": "SIRUP-2026-0585",
+      "name": "Addendum Pekerjaan Fisik Lapangan #2",
+      "agency": "Dinas Lingkungan Hidup",
+      "category": "Road & Civil Construction",
+      "method": "Tender",
+      "budget_m": 420.0,
+      "realization_m": 497.0,
+      "flagged": true,
+      "primary_rule": "Budget Overrun"
+    },
+    {
+      "id": "SIRUP-2026-0586",
+      "name": "Addendum Pekerjaan Fisik Lapangan #3",
+      "agency": "Dinas Sosial",
+      "category": "Road & Civil Construction",
+      "method": "Tender",
+      "budget_m": 420.0,
+      "realization_m": 512.0,
+      "flagged": true,
+      "primary_rule": "Budget Overrun"
+    },
+    {
+      "id": "SIRUP-2026-0587",
+      "name": "Paket Administrasi Belum Lengkap #1",
+      "agency": "Dinas Pendidikan & Kebudayaan",
+      "category": "Office Operations & Consumables",
+      "method": "Pengadaan Langsung",
+      "budget_m": 95.0,
+      "realization_m": 88.0,
+      "flagged": true,
+      "primary_rule": "Data Quality"
+    },
+    {
+      "id": "SIRUP-2026-0588",
+      "name": "Paket Administrasi Belum Lengkap #2",
+      "agency": "Dinas Komunikasi, Informatika & Statistik",
+      "category": "Office Operations & Consumables",
+      "method": "Pengadaan Langsung",
+      "budget_m": 95.0,
+      "realization_m": 88.0,
+      "flagged": true,
+      "primary_rule": "Data Quality"
+    },
+    {
+      "id": "SIRUP-2026-0589",
+      "name": "Paket Administrasi Belum Lengkap #3",
+      "agency": "Dinas Perhubungan",
+      "category": "Office Operations & Consumables",
+      "method": "Pengadaan Langsung",
+      "budget_m": 95.0,
+      "realization_m": 88.0,
+      "flagged": true,
+      "primary_rule": "Data Quality"
+    },
+    {
+      "id": "SIRUP-2026-0590",
+      "name": "Paket Administrasi Belum Lengkap #4",
+      "agency": "Dinas Pertanian & Ketahanan Pangan",
+      "category": "Office Operations & Consumables",
+      "method": "Pengadaan Langsung",
+      "budget_m": 95.0,
+      "realization_m": 88.0,
+      "flagged": true,
+      "primary_rule": "Data Quality"
+    }
+  ]
+}

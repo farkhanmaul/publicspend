@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "publicspend"
+version = "0.1.0"
+description = "Deterministic Public Budget & Procurement Audit Intelligence engine — duplicate detection, IQR/Z-score outliers, vendor concentration HHI, split-purchase risk flags, and preliminary audit working papers."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+  { name = "M. Farkhan Maulana", email = "hello@farkhanmaul.id" }
+]
+keywords = [
+  "audit",
+  "procurement",
+  "public-finance",
+  "governance",
+  "anomaly-detection",
+  "govtech",
+  "spkn",
+  "indonesia",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Intended Audience :: Developers",
+  "Topic :: Office/Business :: Financial :: Accounting",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pytest-cov>=5.0", "build>=1.2", "twine>=5.0"]
+
+[project.urls]
+Homepage = "https://publicspend.farkhanmaul.id"
+Repository = "https://github.com/farkhanmaul/publicspend"
+Documentation = "https://github.com/farkhanmaul/publicspend/tree/main/docs"
+Author = "https://farkhanmaul.id"
+
+[project.scripts]
+publicspend = "publicspend.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v"

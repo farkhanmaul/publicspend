@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://publicspend.farkhanmaul.id/sitemap-index.xml
